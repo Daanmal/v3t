@@ -1,0 +1,343 @@
+[21:40:30] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[21:40:32] [ServerMain/INFO]: Loaded 1407 recipes
+[21:40:32] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[21:40:32] [Server thread/INFO]: Loading properties
+[21:40:32] [Server thread/INFO]: This server is running CraftBukkit version 4534-Spigot-7c52c66-65f1f11 (MC: 1.21.8) (Implementing API version 1.21.8-R0.1-SNAPSHOT)
+[21:40:33] [Server thread/INFO]: *** This version of Spigot contains changes to some enums. If you notice that plugins no longer work after updating, please report this to the developers of those plugins first. ***
+[21:40:33] [Server thread/INFO]: *** If you cannot update those plugins, you can try setting `settings.compatibility.enum-compatibility-mode` to `true` in `bukkit.yml`. ***
+[21:40:33] [Server thread/INFO]: Debug logging is disabled
+[21:40:33] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[21:40:33] [Server thread/INFO]: Using 4 threads for Netty based IO
+[21:40:33] [Server thread/INFO]: Default game type: SURVIVAL
+[21:40:33] [Server thread/INFO]: Generating keypair
+[21:40:33] [Server thread/INFO]: Starting Minecraft server on *:25565
+[21:40:33] [Server thread/INFO]: Using default channel type
+[21:40:33] [Server thread/ERROR]: Could not load 'plugins\worldedit-mod-7.3.16.jar'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:170) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:158) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:122) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.v1_21_R5.CraftServer.loadPlugins(CraftServer.java:468) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.dedicated.DedicatedServer.e(DedicatedServer.java:242) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.MinecraftServer.y(MinecraftServer.java:1007) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:328) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 8 more
+[21:40:33] [Server thread/INFO]: [dynmap] Loading dynmap v3.7-SNAPSHOT-968
+[21:40:33] [Server thread/INFO]: [dynmap] version=4534-Spigot-7c52c66-65f1f11 (MC: 1.21.8)
+[21:40:33] [Server thread/ERROR]: [dynmap] Cannot find [Lnet.minecraft.server.BiomeBase;
+[21:40:33] [Server thread/ERROR]: [dynmap] Cannot find net.minecraft.server.BiomeStorage
+[21:40:33] [Server thread/ERROR]: [dynmap] Unable to find method getHandle for org.bukkit.craftbukkit.v1_21_R5.CraftChunk
+[21:40:33] [Server thread/ERROR]: [dynmap] Unable to find method getValue for com.mojang.authlib.properties.Property
+[21:40:33] [Server thread/ERROR]: [dynmap] Error loading org.dynmap.bukkit.helper.BukkitVersionHelperCB
+java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:74) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[?:?]
+	at org.dynmap.bukkit.Helper.loadVersionHelper(Helper.java:15) ~[?:?]
+	at org.dynmap.bukkit.Helper.getHelper(Helper.java:109) ~[?:?]
+	at org.dynmap.bukkit.DynmapPlugin.onLoad(DynmapPlugin.java:900) ~[?:?]
+	at org.bukkit.craftbukkit.v1_21_R5.CraftServer.loadPlugins(CraftServer.java:473) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.dedicated.DedicatedServer.e(DedicatedServer.java:242) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.MinecraftServer.y(MinecraftServer.java:1007) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:328) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.lang.IllegalArgumentException: Error initializing dynmap - bukkit version incompatible!
+	at org.dynmap.bukkit.helper.BukkitVersionHelperGeneric.<init>(BukkitVersionHelperGeneric.java:166) ~[?:?]
+	at org.dynmap.bukkit.helper.BukkitVersionHelperCB.<init>(BukkitVersionHelperCB.java:44) ~[?:?]
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	... 10 more
+[21:40:33] [Server thread/INFO]: [dynmap] Mod Support API available
+[21:40:33] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser-Spigot v2.8.4-SNAPSHOT
+[21:40:34] [Server thread/INFO]: [Geyser-Spigot] Extensies laden...
+[21:40:34] [Server thread/INFO]: [Geyser-Spigot] 0 extensie(s) geladen
+[21:40:34] [Server thread/INFO]: [Chunky] Loading Chunky v1.4.40
+[21:40:34] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[21:40:34] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[21:40:34] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[21:40:34] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[21:40:34] [Server thread/INFO]: Preparing level "world"
+[21:40:34] [Server thread/INFO]: -------- World Settings For [world] --------
+[21:40:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[21:40:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[21:40:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[21:40:34] [Server thread/INFO]: View Distance: 10
+[21:40:34] [Server thread/INFO]: Simulation Distance: 10
+[21:40:34] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[21:40:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[21:40:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[21:40:34] [Server thread/INFO]: Max TNT Explosions: 100
+[21:40:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Potato Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Vine Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[21:40:34] [Server thread/INFO]: Mob Spawn Range: 6
+[21:40:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[21:40:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[21:40:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[21:40:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[21:40:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[21:40:34] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[21:40:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[21:40:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[21:40:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[21:40:34] [Server thread/INFO]: View Distance: 10
+[21:40:34] [Server thread/INFO]: Simulation Distance: 10
+[21:40:34] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[21:40:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[21:40:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[21:40:34] [Server thread/INFO]: Max TNT Explosions: 100
+[21:40:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Potato Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Vine Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[21:40:34] [Server thread/INFO]: Mob Spawn Range: 6
+[21:40:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[21:40:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[21:40:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[21:40:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[21:40:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[21:40:34] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[21:40:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[21:40:34] [Server thread/INFO]: Item Merge Radius: 2.5
+[21:40:34] [Server thread/INFO]: Item Despawn Rate: 6000
+[21:40:34] [Server thread/INFO]: View Distance: 10
+[21:40:34] [Server thread/INFO]: Simulation Distance: 10
+[21:40:34] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[21:40:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[21:40:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[21:40:34] [Server thread/INFO]: Max TNT Explosions: 100
+[21:40:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Cane Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Melon Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Potato Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Vine Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[21:40:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[21:40:34] [Server thread/INFO]: Mob Spawn Range: 6
+[21:40:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[21:40:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[21:40:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[21:40:34] [Server thread/INFO]: Experience Merge Radius: 3.0
+[21:40:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[21:40:34] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[21:40:35] [Worker-Main-13/INFO]: Preparing spawn area: 0%
+[21:40:35] [Worker-Main-13/INFO]: Preparing spawn area: 0%
+[21:40:35] [Server thread/INFO]: Time elapsed: 717 ms
+[21:40:35] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[21:40:35] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:40:35] [Server thread/INFO]: Time elapsed: 183 ms
+[21:40:35] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[21:40:35] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[21:40:35] [Server thread/INFO]: Time elapsed: 58 ms
+[21:40:35] [Server thread/INFO]: [dynmap] Enabling dynmap v3.7-SNAPSHOT-968
+[21:40:35] [Server thread/INFO]: [dynmap] Dynmap is disabled (unsupported platform)
+[21:40:35] [Server thread/ERROR]: Error occurred while enabling dynmap v3.7-SNAPSHOT-968 (Is it up to date?)
+java.lang.NullPointerException: Cannot invoke "org.dynmap.DynmapCore.disableCore()" because "this.core" is null
+	at org.dynmap.bukkit.DynmapPlugin.onDisable(DynmapPlugin.java:1094) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:269) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.dynmap.bukkit.DynmapPlugin.onEnable(DynmapPlugin.java:916) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:267) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:342) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:492) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.v1_21_R5.CraftServer.enablePlugin(CraftServer.java:579) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at org.bukkit.craftbukkit.v1_21_R5.CraftServer.enablePlugins(CraftServer.java:493) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:652) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:437) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.dedicated.DedicatedServer.e(DedicatedServer.java:275) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.MinecraftServer.y(MinecraftServer.java:1007) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:328) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[21:40:35] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.8.4-SNAPSHOT
+[21:40:36] [Server thread/INFO]: [Chunky] Enabling Chunky v1.4.40
+[21:40:36] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[21:40:37] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[21:40:37] [Server thread/INFO]: [Geyser-Spigot] 
+[21:40:37] [Server thread/INFO]: [Geyser-Spigot] Geyser versie 2.8.4-b944 (git-master-71803c0) wordt geladen
+[21:40:37] [Server thread/INFO]: [Geyser-Spigot] 
+[21:40:37] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[21:40:39] [GeyserServer-3-1/INFO]: [Geyser-Spigot] Geyser is gestart op UDP-poort 19132
+[21:40:39] [Server thread/INFO]: [Geyser-Spigot] Klaar (2,138s)! Voer /geyser help uit voor help!
+[21:40:39] [Server thread/INFO]: Done (4.926s)! For help, type "help"
+[21:44:30] [User Authenticator #1/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[21:44:32] [Server thread/INFO]: Boas joined the game
+[21:44:32] [Server thread/INFO]: Boas[/62.45.136.213:59181] logged in with entity id 2 at ([world]-1079.9750499409295, 121.11813573259002, 839.7133985254299)
+[21:45:21] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
+[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 736 -1070 69 751 minecraft:grass_block[snowy=false]
+[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 128 block(s)]
+[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 726 -1070 69 735 minecraft:grass_block[snowy=false]
+[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 80 block(s)]
+[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 752 -1070 69 767 minecraft:grass_block[snowy=false]
+[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 123 block(s)]
+[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 768 -1070 69 783 minecraft:grass_block[snowy=false]
+[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 123 block(s)]
+[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 784 -1070 69 799 minecraft:grass_block[snowy=false]
+[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 120 block(s)]
+[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 800 -1070 69 806 minecraft:grass_block[snowy=false]
+[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 49 block(s)]
+[21:45:25] [User Authenticator #2/INFO]: UUID of player JammmieW is c772f9e9-aa16-3709-a71f-4155f3cadf9b
+[21:45:26] [Server thread/INFO]: JammmieW joined the game
+[21:45:26] [Server thread/INFO]: JammmieW[/62.45.119.163:15364] logged in with entity id 416 at ([world]-985.5, 66.0, 783.5)
+[21:45:29] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
+[21:45:29] [Server thread/INFO]: Boas issued server command: /fill -1056 63 721 -1041 70 721 minecraft:grass_block[snowy=false]
+[21:45:29] [Server thread/INFO]: [Boas: Successfully filled 127 block(s)]
+[21:45:29] [Server thread/INFO]: Boas issued server command: /fill -1040 63 721 -1040 70 721 minecraft:grass_block[snowy=false]
+[21:45:29] [Server thread/INFO]: [Boas: Successfully filled 8 block(s)]
+[21:47:27] [Server thread/INFO]: Boas issued server command: /gamemode creative JammmieW
+[21:47:27] [Server thread/INFO]: [Boas: Set JammmieW's game mode to Creative Mode]
+[21:48:33] [Server thread/INFO]: Boas lost connection: Disconnected
+[21:48:33] [Server thread/INFO]: Boas left the game
+[21:49:55] [User Authenticator #3/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[21:49:55] [Server thread/INFO]: Boas joined the game
+[21:49:55] [Server thread/INFO]: Boas[/62.45.136.213:59023] logged in with entity id 1933 at ([world]-1048.59931618754, 117.01842865611489, 803.8785248369269)
+[21:50:19] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
+[21:50:19] [Server thread/INFO]: Boas issued server command: /fill -1056 62 800 -1055 68 810 minecraft:grass_block[snowy=false]
+[21:50:19] [Server thread/INFO]: [Boas: Successfully filled 132 block(s)]
+[21:50:19] [Server thread/INFO]: Boas issued server command: /fill -1070 62 800 -1057 68 810 minecraft:grass_block[snowy=false]
+[21:50:19] [Server thread/INFO]: [Boas: Successfully filled 935 block(s)]
+[21:50:19] [Server thread/INFO]: Boas issued server command: /fill -1056 62 798 -1055 68 799 minecraft:grass_block[snowy=false]
+[21:50:19] [Server thread/INFO]: [Boas: Successfully filled 24 block(s)]
+[21:50:19] [Server thread/INFO]: Boas issued server command: /fill -1070 62 798 -1057 68 799 minecraft:grass_block[snowy=false]
+[21:50:19] [Server thread/INFO]: [Boas: Successfully filled 170 block(s)]
+[21:50:24] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
+[21:50:24] [Server thread/INFO]: Boas issued server command: /fill -1056 62 800 -1055 68 810 minecraft:air
+[21:50:24] [Server thread/INFO]: [Boas: Successfully filled 154 block(s)]
+[21:50:24] [Server thread/INFO]: Boas issued server command: /fill -1070 62 800 -1057 68 810 minecraft:air
+[21:50:24] [Server thread/INFO]: [Boas: Successfully filled 1078 block(s)]
+[21:50:24] [Server thread/INFO]: Boas issued server command: /fill -1056 62 798 -1055 68 799 minecraft:air
+[21:50:24] [Server thread/INFO]: [Boas: Successfully filled 28 block(s)]
+[21:50:24] [Server thread/INFO]: Boas issued server command: /fill -1070 62 798 -1057 68 799 minecraft:air
+[21:50:24] [Server thread/INFO]: [Boas: Successfully filled 196 block(s)]
+[21:50:28] [Server thread/INFO]: JammmieW issued server command: /seed
+[21:50:35] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
+[21:50:35] [Server thread/INFO]: Boas issued server command: /fill -1056 61 798 -1055 62 799 minecraft:grass_block[snowy=false]
+[21:50:35] [Server thread/INFO]: [Boas: Successfully filled 8 block(s)]
+[21:50:35] [Server thread/INFO]: Boas issued server command: /fill -1056 61 800 -1055 62 811 minecraft:grass_block[snowy=false]
+[21:50:35] [Server thread/INFO]: [Boas: Successfully filled 46 block(s)]
+[21:50:35] [Server thread/INFO]: Boas issued server command: /fill -1070 61 798 -1057 62 799 minecraft:grass_block[snowy=false]
+[21:50:35] [Server thread/INFO]: [Boas: Successfully filled 56 block(s)]
+[21:50:35] [Server thread/INFO]: Boas issued server command: /fill -1070 61 800 -1057 62 811 minecraft:grass_block[snowy=false]
+[21:50:35] [Server thread/INFO]: [Boas: Successfully filled 323 block(s)]
+[21:50:37] [Server thread/INFO]: JammmieW issued server command: /seed
+[21:50:39] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
+[21:50:39] [Server thread/INFO]: Boas issued server command: /fill -1070 62 800 -1070 68 811 minecraft:grass_block[snowy=false]
+[21:50:39] [Server thread/INFO]: [Boas: Successfully filled 72 block(s)]
+[21:50:39] [Server thread/INFO]: Boas issued server command: /fill -1070 62 797 -1070 68 799 minecraft:grass_block[snowy=false]
+[21:50:39] [Server thread/INFO]: [Boas: Successfully filled 19 block(s)]
+[21:50:45] [Server thread/INFO]: Boas issued server command: /seed
+[21:50:52] [Server thread/INFO]: JammmieW issued server command: /seed
+[21:51:18] [Server thread/INFO]: Boas issued server command: /setblock -1044 62 812 minecraft:bedrock
+[21:51:18] [Server thread/INFO]: [Boas: Changed the block at -1044, 62, 812]
+[21:51:36] [Server thread/INFO]: Boas issued server command: /setblock -1043 62 807 minecraft:bedrock
+[21:51:36] [Server thread/INFO]: [Boas: Changed the block at -1043, 62, 807]
+[21:51:58] [Server thread/INFO]: Boas issued server command: /gamemode survival
+[21:51:58] [Server thread/INFO]: [Boas: Set own game mode to Survival Mode]
+[21:52:10] [Server thread/INFO]: Boas issued server command: /gamemode creative
+[21:52:10] [Server thread/INFO]: [Boas: Set own game mode to Creative Mode]
+[21:53:21] [Server thread/INFO]: Boas issued server command: /time set night
+[21:53:21] [Server thread/INFO]: [Boas: Set the time to 13000]
+[21:54:05] [Server thread/INFO]: JammmieW lost connection: Disconnected
+[21:54:05] [Server thread/INFO]: JammmieW left the game
+[21:55:27] [User Authenticator #4/INFO]: UUID of player JammmieW is c772f9e9-aa16-3709-a71f-4155f3cadf9b
+[21:55:27] [Server thread/INFO]: JammmieW joined the game
+[21:55:27] [Server thread/INFO]: JammmieW[/62.45.119.163:15486] logged in with entity id 3542 at ([world]-1012.1595574023811, 67.17900136792812, 783.00081826356)
+[21:56:21] [Server thread/INFO]: Boas issued server command: /setblock -1122 110 814
+[21:57:52] [Server thread/INFO]: JammmieW lost connection: Disconnected
+[21:57:52] [Server thread/INFO]: JammmieW left the game
+[21:57:53] [Server thread/INFO]: Boas issued server command: /setblock -1124 100 814 minecraft:bedrock
+[21:57:53] [Server thread/INFO]: [Boas: Changed the block at -1124, 100, 814]
+[21:59:00] [User Authenticator #5/INFO]: UUID of player daanmal is 704c94c1-b651-3f22-94ef-66fea9b7c5f8
+[21:59:01] [Server thread/INFO]: daanmal joined the game
+[21:59:01] [Server thread/INFO]: daanmal[/62.238.138.18:33984] logged in with entity id 4173 at ([world]-1058.6118817918023, 93.98180061677799, 726.2506375901064)
+[21:59:12] [Server thread/INFO]: daanmal issued server command: /tp daanmal Boas
+[21:59:12] [Server thread/INFO]: [daanmal: Teleported daanmal to Boas]
+[21:59:57] [User Authenticator #6/INFO]: UUID of player JammmieW is c772f9e9-aa16-3709-a71f-4155f3cadf9b
+[21:59:57] [Server thread/INFO]: JammmieW joined the game
+[21:59:57] [Server thread/INFO]: JammmieW[/62.45.119.163:15437] logged in with entity id 4328 at ([world]-1050.801620417064, 63.0, 794.5009553881368)
+[22:02:42] [Server thread/INFO]: Boas issued server command: /time set day
+[22:02:42] [Server thread/INFO]: [Boas: Set the time to 1000]
+[22:02:45] [Server thread/INFO]: Boas lost connection: Disconnected
+[22:02:45] [Server thread/INFO]: Boas left the game
+[22:03:48] [Server thread/INFO]: JammmieW issued server command: /seed
+[22:04:12] [Server thread/INFO]: JammmieW issued server command: /random
+[22:17:04] [Server thread/INFO]: daanmal issued server command: /time set noon
+[22:17:04] [Server thread/INFO]: [daanmal: Set the time to 6000]
+[22:17:11] [Server thread/INFO]: daanmal issued server command: /time set night
+[22:17:11] [Server thread/INFO]: [daanmal: Set the time to 13000]
+[22:20:13] [Server thread/INFO]: daanmal issued server command: /time set day
+[22:20:13] [Server thread/INFO]: [daanmal: Set the time to 1000]
+[22:20:18] [Server thread/INFO]: daanmal issued server command: /seed
+[22:20:25] [Server thread/INFO]: JammmieW issued server command: /seed
+[22:20:32] [Async Chat Thread - #0/INFO]: [Not Secure] <daanmal> ./seed
+[22:20:38] [Server thread/INFO]: daanmal issued server command: /op JammmieW
+[22:20:38] [Server thread/INFO]: [daanmal: Made JammmieW a server operator]
+[22:20:40] [Server thread/INFO]: JammmieW issued server command: /seed
+[22:20:44] [Server thread/INFO]: daanmal issued server command: /deop JammmieW
+[22:20:44] [Server thread/INFO]: [daanmal: Made JammmieW no longer a server operator]
+[22:21:49] [Server thread/INFO]: daanmal lost connection: Disconnected
+[22:21:49] [Server thread/INFO]: daanmal left the game
+[22:22:58] [Server thread/INFO]: JammmieW issued server command: /list
+[22:26:35] [Server thread/INFO]: [Not Secure] [Server] server gaat uit
+[22:26:47] [Async Chat Thread - #2/INFO]: [Not Secure] <JammmieW> oke
+[22:27:06] [Server thread/INFO]: JammmieW lost connection: Disconnected
+[22:27:06] [Server thread/INFO]: JammmieW left the game
+[22:27:38] [Server thread/INFO]: Stopping server
+[22:27:38] [Server thread/INFO]: [Chunky] Disabling Chunky v1.4.40
+[22:27:38] [Server thread/INFO]: [Geyser-Spigot] Disabling Geyser-Spigot v2.8.4-SNAPSHOT
+[22:27:38] [Server thread/INFO]: [Geyser-Spigot] Geyser wordt afgesloten.
+[22:27:39] [Server thread/INFO]: [Geyser-Spigot] Geyser is succesvol afgesloten.
+[22:27:39] [Server thread/INFO]: Saving players
+[22:27:39] [Server thread/INFO]: Saving worlds
+[22:27:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[22:27:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[22:27:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[22:27:39] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[22:27:39] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[22:27:39] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[22:27:39] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
