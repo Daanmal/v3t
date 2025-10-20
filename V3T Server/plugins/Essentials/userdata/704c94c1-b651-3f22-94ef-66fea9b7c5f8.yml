@@ -1,0 +1,63 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 62.238.138.18
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1760219631895
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1760971132104
+  login: 1760968784467
+money: '999999999999'
+logoutlocation:
+  world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+  world-name: world
+  x: -1095.8309674917243
+  y: 66.0
+  z: 2212.877963969721
+  yaw: -167.0963134765625
+  pitch: 40.04988479614258
+last-account-name: daanmal
+lastlocation:
+  world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+  world-name: world
+  x: -2562.7587375558082
+  y: 139.1235416032303
+  z: -234.59487067357367
+  yaw: 102.7496337890625
+  pitch: 60.59996032714844
+homes:
+  home:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -1003.6743989192934
+    y: 13.0
+    z: 1896.0340288656141
+    yaw: 16.58087158203125
+    pitch: 42.900150299072266
+  cave:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -974.523869793144
+    y: 28.0
+    z: 1700.350242525459
+    yaw: 101.84747314453125
+    pitch: 42.149993896484375
+  cave2:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -936.6575052468945
+    y: 22.0
+    z: 1662.0573303219148
+    yaw: -118.65167236328125
+    pitch: 24.300010681152344

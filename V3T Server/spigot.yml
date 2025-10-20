@@ -122,6 +122,8 @@ world-settings:
     max-tick-time:
       tile: 50
       entity: 50
+  worldeditregentempworld:
+    verbose: false
 commands:
   silent-commandblock-console: false
   log: true

@@ -1,0 +1,89 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 62.238.143.84
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1760974302908
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1760974781153
+  login: 1760973911243
+money: '999999999999'
+last-account-name: Lucieduuk
+logoutlocation:
+  world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+  world-name: world_nether
+  x: -317.30001
+  y: 14.0
+  z: 204.69999
+  yaw: -111.738525390625
+  pitch: 14.950180053710938
+lastlocation:
+  world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+  world-name: world_nether
+  x: -18.673437
+  y: 15.0
+  z: 174.07118
+  yaw: 171.661376953125
+  pitch: 14.331985473632812
+homes:
+  huis:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -763.9177
+    y: 85.0
+    z: 1291.30001
+    yaw: 85.30975341796875
+    pitch: 49.0574951171875
+  boas:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -516.28125
+    y: 76.0
+    z: 1416.8501
+    yaw: -74.84909057617188
+    pitch: 13.274185180664062
+  farm:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -529.5277
+    y: 52.0
+    z: 1684.69999
+    yaw: 176.7445068359375
+    pitch: 13.14105224609375
+  nether:
+    world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+    world-name: world_nether
+    x: -51.503693
+    y: 35.0
+    z: 165.67783
+    yaw: 167.20867919921875
+    pitch: 8.507354736328125
+  bastion:
+    world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+    world-name: world_nether
+    x: -381.5779
+    y: 45.0
+    z: 198.33124
+    yaw: 78.06964111328125
+    pitch: 36.62066650390625
+  netherite:
+    world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+    world-name: world_nether
+    x: -319.30001
+    y: 13.0
+    z: 204.69999
+    yaw: -106.78076171875
+    pitch: 31.154815673828125
+past-usernames:
+- .Lucieduuk

@@ -1,0 +1,167 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 62.45.119.163
+afk: false
+socialspy: true
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1760219124299
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1760221510512
+  login: 1760219726053
+money: '999999999999'
+logoutlocation:
+  world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+  world-name: world
+  x: -2469.5470709766673
+  y: 67.0
+  z: -115.15769881327388
+  yaw: -157.50006103515625
+  pitch: -12.30001449584961
+last-account-name: JammmieW
+homes:
+  home:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -1507.974557518893
+    y: 70.0
+    z: 505.631592879871
+    yaw: -91.0673828125
+    pitch: 16.79998779296875
+  nether:
+    world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+    world-name: world_nether
+    x: -177.61212927686674
+    y: 113.0
+    z: 66.81149631915136
+    yaw: 53.249755859375
+    pitch: 16.500015258789062
+  fortress:
+    world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+    world-name: world_nether
+    x: -212.4706948716275
+    y: 60.0
+    z: -79.9513029973792
+    yaw: -156.750244140625
+    pitch: 3.600053310394287
+  y16:
+    world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+    world-name: world_nether
+    x: -205.69999998807907
+    y: 16.0
+    z: -127.69999998807907
+    yaw: -84.60076904296875
+    pitch: 10.350064277648926
+  bij:
+    world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+    world-name: world_nether
+    x: -378.30000001192093
+    y: 82.0
+    z: 181.5259623908791
+    yaw: 94.6484375
+    pitch: 32.39997863769531
+  portalroom:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -1198.5196812599308
+    y: -31.0
+    z: 600.4350640135827
+    yaw: -82.19708251953125
+    pitch: 41.999961853027344
+  endgateway:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 361.703870734417
+    y: 61.0
+    z: -1000.467809983453
+    yaw: 54.599273681640625
+    pitch: 18.149890899658203
+  death:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: -204.89291917935947
+    y: 58.0
+    z: -1053.1963062767725
+    yaw: -136.20094299316406
+    pitch: 37.050167083740234
+  end:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: -875.3000000119209
+    y: 123.875
+    z: -879.8501328367622
+    yaw: -34.052001953125
+    pitch: 57.29990768432617
+  endcity1:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: -899.2230330875859
+    y: 62.0
+    z: -1513.6370645899167
+    yaw: 134.5483856201172
+    pitch: 9.600000381469727
+  endcity2:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: -911.4702286689457
+    y: 73.0
+    z: -1871.1924509491362
+    yaw: 169.94837951660156
+    pitch: 11.099966049194336
+  endcity2_2:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: -890.3930889540209
+    y: 101.0
+    z: -1873.9651747431299
+    yaw: -117.4516372680664
+    pitch: 29.099987030029297
+  endship:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: -830.9860239964115
+    y: 150.0
+    z: -1877.213198772923
+    yaw: 82.49923706054688
+    pitch: 9.899962425231934
+  mansion:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -2075.0795848465887
+    y: 66.0
+    z: -498.7783404326611
+    yaw: 82.18264770507812
+    pitch: 20.24998664855957
+  base:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -2472.7314578236887
+    y: 67.0
+    z: -115.72325495230525
+    yaw: 90.73974609375
+    pitch: 31.79996681213379
+  cave:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -2487.1860743309717
+    y: -31.0
+    z: -172.02014016718456
+    yaw: 106.64964294433594
+    pitch: -17.85000991821289
+lastlocation:
+  world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+  world-name: world
+  x: -2497.393875093914
+  y: 66.0
+  z: -130.51777000959345
+  yaw: -92.09912109375
+  pitch: 9.449931144714355

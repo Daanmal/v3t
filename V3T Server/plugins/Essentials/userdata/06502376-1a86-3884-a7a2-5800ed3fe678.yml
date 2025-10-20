@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 185.204.1.184
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1760797496272
+  login: 1760797494967
+money: '0'
+last-account-name: Lucieduuk
+logoutlocation:
+  world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+  world-name: world
+  x: -985.5
+  y: 66.0
+  z: 783.5
+  yaw: 4.0723042488098145
+  pitch: 0.0

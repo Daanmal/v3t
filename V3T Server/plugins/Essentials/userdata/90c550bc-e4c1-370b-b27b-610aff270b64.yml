@@ -1,0 +1,191 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 62.45.221.73
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1760975160155
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1760975190346
+  login: 1760973805574
+money: '999999999999'
+lastlocation:
+  world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+  world-name: world_nether
+  x: -310.03271977371384
+  y: 15.0
+  z: 201.61300989965142
+  yaw: -118.33429718017578
+  pitch: -6.150114059448242
+logoutlocation:
+  world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+  world-name: world
+  x: -465.81010169947115
+  y: 64.0
+  z: 1440.1622847745189
+  yaw: 146.69403076171875
+  pitch: 20.700292587280273
+last-account-name: Boas
+homes:
+  ede:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -1203.1818820387027
+    y: -28.0
+    z: 600.5233783812282
+    yaw: 89.40338134765625
+    pitch: 45.44999694824219
+  void:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 354.0974328938052
+    y: 62.0
+    z: -978.4384126315708
+    yaw: -114.44898986816406
+    pitch: 27.74997901916504
+  void1:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 743.599309736994
+    y: 59.0
+    z: -1043.7750564180922
+    yaw: -168.90234375
+    pitch: 76.79969787597656
+  void2:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 876.0493713634752
+    y: 58.0
+    z: -827.7957593660161
+    yaw: -38.8524055480957
+    pitch: 16.199779510498047
+  void3:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 1033.2681585517125
+    y: 65.0
+    z: -512.409749423206
+    yaw: -92.25263977050781
+    pitch: 13.350204467773438
+  void4:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 1634.4060605721209
+    y: 60.0
+    z: 146.05378283154167
+    yaw: -17.553220748901367
+    pitch: 12.300213813781738
+  void5:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 1414.2696726815761
+    y: 61.0
+    z: 417.7509681428278
+    yaw: 66.44768524169922
+    pitch: 19.500198364257812
+  endcity:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 753.510395201378
+    y: 61.0
+    z: 1173.8947172770156
+    yaw: 154.19775390625
+    pitch: 6.450204849243164
+  endship:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 713.5110734252473
+    y: 119.0
+    z: 1182.5772482674488
+    yaw: -2.700512647628784
+    pitch: 18.150287628173828
+  grotecave:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -510.30000001192093
+    y: -16.0
+    z: 1308.699999988079
+    yaw: 109.046142578125
+    pitch: 27.750017166137695
+  base:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -476.1281923576974
+    y: 64.0
+    z: 1429.1931612142382
+    yaw: -85.2060546875
+    pitch: 21.750282287597656
+  endcity2:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 716.383009785017
+    y: 74.0
+    z: 1085.300000011921
+    yaw: -78.45181274414062
+    pitch: 28.500244140625
+  eehh:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 752.4617126753805
+    y: 91.20000004768372
+    z: 1082.4721734043114
+    yaw: -143.55166625976562
+    pitch: 61.500022888183594
+  torentop:
+    world: 7a9d4575-ee68-40ee-9b8e-011c32d78f2c
+    world-name: world_the_end
+    x: 746.1910996833636
+    y: 122.0
+    z: 1080.4758483712615
+    yaw: -40.95562744140625
+    pitch: 18.599937438964844
+  fortress:
+    world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+    world-name: world_nether
+    x: 21.33758901995313
+    y: 73.0
+    z: 246.69999998807907
+    yaw: -7.798675537109375
+    pitch: 31.349870681762695
+  fortress2:
+    world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+    world-name: world_nether
+    x: 107.87598269744515
+    y: 61.0
+    z: 291.4976318772489
+    yaw: 92.70098876953125
+    pitch: 31.499866485595703
+  trial:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -500.5585484384383
+    y: -31.0
+    z: 1117.5541174651887
+    yaw: 90.00384521484375
+    pitch: 10.199974060058594
+  farm:
+    world: c85755e8-8f27-4c0b-b9b3-6ad5c390605b
+    world-name: world
+    x: -500.77811496679556
+    y: 77.0
+    z: 1418.5187614909232
+    yaw: -1.35552978515625
+    pitch: 24.450098037719727
+  bastion:
+    world: 98c3578e-eb9b-4d2d-b4e1-1d82e5df2d27
+    world-name: world_nether
+    x: -408.71804247716454
+    y: 44.0
+    z: 229.93399768770968
+    yaw: 56.266357421875
+    pitch: 17.249998092651367

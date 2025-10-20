@@ -1,343 +1,1002 @@
-[21:40:30] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[21:40:32] [ServerMain/INFO]: Loaded 1407 recipes
-[21:40:32] [Server thread/INFO]: Starting minecraft server version 1.21.8
-[21:40:32] [Server thread/INFO]: Loading properties
-[21:40:32] [Server thread/INFO]: This server is running CraftBukkit version 4534-Spigot-7c52c66-65f1f11 (MC: 1.21.8) (Implementing API version 1.21.8-R0.1-SNAPSHOT)
-[21:40:33] [Server thread/INFO]: *** This version of Spigot contains changes to some enums. If you notice that plugins no longer work after updating, please report this to the developers of those plugins first. ***
-[21:40:33] [Server thread/INFO]: *** If you cannot update those plugins, you can try setting `settings.compatibility.enum-compatibility-mode` to `true` in `bukkit.yml`. ***
-[21:40:33] [Server thread/INFO]: Debug logging is disabled
-[21:40:33] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[21:40:33] [Server thread/INFO]: Using 4 threads for Netty based IO
-[21:40:33] [Server thread/INFO]: Default game type: SURVIVAL
-[21:40:33] [Server thread/INFO]: Generating keypair
-[21:40:33] [Server thread/INFO]: Starting Minecraft server on *:25565
-[21:40:33] [Server thread/INFO]: Using default channel type
-[21:40:33] [Server thread/ERROR]: Could not load 'plugins\worldedit-mod-7.3.16.jar'
-org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
-	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:170) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
-	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:158) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
-	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:122) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
-	at org.bukkit.craftbukkit.v1_21_R5.CraftServer.loadPlugins(CraftServer.java:468) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.dedicated.DedicatedServer.e(DedicatedServer.java:242) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.MinecraftServer.y(MinecraftServer.java:1007) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:328) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+[15:03:18] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[15:03:19] [ServerMain/INFO]: Loaded 1407 recipes
+[15:03:20] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[15:03:20] [Server thread/INFO]: Loading properties
+[15:03:20] [Server thread/INFO]: This server is running CraftBukkit version 4534-Spigot-7c52c66-65f1f11 (MC: 1.21.8) (Implementing API version 1.21.8-R0.1-SNAPSHOT)
+[15:03:20] [Server thread/INFO]: *** This version of Spigot contains changes to some enums. If you notice that plugins no longer work after updating, please report this to the developers of those plugins first. ***
+[15:03:20] [Server thread/INFO]: *** If you cannot update those plugins, you can try setting `settings.compatibility.enum-compatibility-mode` to `true` in `bukkit.yml`. ***
+[15:03:20] [Server thread/INFO]: Debug logging is disabled
+[15:03:20] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[15:03:20] [Server thread/INFO]: Using 4 threads for Netty based IO
+[15:03:20] [Server thread/INFO]: Default game type: SURVIVAL
+[15:03:20] [Server thread/INFO]: Generating keypair
+[15:03:20] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:03:21] [Server thread/INFO]: Using default channel type
+[15:03:21] [Server thread/INFO]: [LuckPerms] Loading LuckPerms v5.5.0
+[15:03:21] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v7.3.16+cbf4bd5
+[15:03:22] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@3e3406d0]
+[15:03:22] [Server thread/INFO]: [Chunky] Loading Chunky v1.4.40
+[15:03:22] [Server thread/INFO]: [Essentials] Loading Essentials v2.21.2
+[15:03:22] [Server thread/INFO]: [floodgate] Loading floodgate v2.2.5-SNAPSHOT (b120-0a8cba0)
+[15:03:22] [Server thread/INFO]: [floodgate] Het duurde 468ms voordat Floodgate opstartte
+[15:03:22] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v7.0.14+2339-43997ec
+[15:03:22] [Server thread/INFO]: [AuthMe] Loading AuthMe v5.6.0-bCUSTOM
+[15:03:22] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser-Spigot v2.8.4-SNAPSHOT
+[15:03:23] [Server thread/INFO]: [Geyser-Spigot] Extensies laden...
+[15:03:23] [Server thread/INFO]: [Geyser-Spigot] 0 extensie(s) geladen
+[15:03:23] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.0
+[15:03:23] [Server thread/INFO]: [0;36;1m       [0;36;22m __    [m
+[15:03:23] [Server thread/INFO]: [0;36;1m  |    [0;36;22m|__)   [0;32;22mLuckPerms[m [0;36;1mv5.5.0[m
+[15:03:23] [Server thread/INFO]: [0;36;1m  |___ [0;36;22m|      [0;30;1mRunning on Bukkit - CraftBukkit[m
+[15:03:23] [Server thread/INFO]: [m
+[15:03:23] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[15:03:23] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[15:03:23] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[15:03:23] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[15:03:23] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 766ms)
+[15:03:23] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.3.16+cbf4bd5
+[15:03:23] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[15:03:23] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[15:03:24] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v1_21_6.PaperweightAdapter as the Bukkit adapter
+[15:03:25] [Server thread/INFO]: [WorldEdit] ====================================================
+[15:03:25] [Server thread/INFO]: [WorldEdit]  WorldEdit works better if you use Paper 
+[15:03:25] [Server thread/INFO]: [WorldEdit]  as your server software. 
+[15:03:25] [Server thread/INFO]: [WorldEdit]   
+[15:03:25] [Server thread/INFO]: [WorldEdit]  Paper offers significant performance improvements,
+[15:03:25] [Server thread/INFO]: [WorldEdit]  bug fixes, security enhancements and optional
+[15:03:25] [Server thread/INFO]: [WorldEdit]  features for server owners to enhance their server.
+[15:03:25] [Server thread/INFO]: [WorldEdit]   
+[15:03:25] [Server thread/INFO]: [WorldEdit]  Paper includes Timings v2, which is significantly
+[15:03:25] [Server thread/INFO]: [WorldEdit]  better at diagnosing lag problems over v1.
+[15:03:25] [Server thread/INFO]: [WorldEdit]   
+[15:03:25] [Server thread/INFO]: [WorldEdit]  All of your plugins should still work, and the
+[15:03:25] [Server thread/INFO]: [WorldEdit]  Paper community will gladly help you fix any issues.
+[15:03:25] [Server thread/INFO]: [WorldEdit]   
+[15:03:25] [Server thread/INFO]: [WorldEdit]  Join the Paper Community @ https://papermc.io
+[15:03:25] [Server thread/INFO]: [WorldEdit] ====================================================
+[15:03:25] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:03:25] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:03:25] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:03:25] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:03:25] [Server thread/INFO]: Preparing level "world"
+[15:03:25] [Server thread/INFO]: -------- World Settings For [world] --------
+[15:03:25] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:03:25] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:03:25] [Server thread/INFO]: Simulation Distance: 10
+[15:03:25] [Server thread/INFO]: View Distance: 10
+[15:03:25] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:03:25] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:03:25] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:03:25] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[15:03:25] [Server thread/INFO]: Mob Spawn Range: 6
+[15:03:25] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:03:25] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Potato Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[15:03:25] [Server thread/INFO]: Max TNT Explosions: 100
+[15:03:25] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[15:03:25] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[15:03:25] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:03:25] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[15:03:25] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[15:03:25] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:03:25] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:03:25] [Server thread/INFO]: Simulation Distance: 10
+[15:03:25] [Server thread/INFO]: View Distance: 10
+[15:03:25] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:03:25] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:03:25] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:03:25] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[15:03:25] [Server thread/INFO]: Mob Spawn Range: 6
+[15:03:25] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:03:25] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Potato Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[15:03:25] [Server thread/INFO]: Max TNT Explosions: 100
+[15:03:25] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[15:03:25] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[15:03:25] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:03:25] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[15:03:25] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[15:03:25] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:03:25] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:03:25] [Server thread/INFO]: Simulation Distance: 10
+[15:03:25] [Server thread/INFO]: View Distance: 10
+[15:03:25] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:03:25] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:03:25] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:03:25] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[15:03:25] [Server thread/INFO]: Mob Spawn Range: 6
+[15:03:25] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:03:25] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Potato Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[15:03:25] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[15:03:25] [Server thread/INFO]: Max TNT Explosions: 100
+[15:03:25] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[15:03:25] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[15:03:25] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:03:25] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[15:03:25] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[15:03:26] [Worker-Main-9/INFO]: Preparing spawn area: 0%
+[15:03:26] [Server thread/INFO]: Time elapsed: 480 ms
+[15:03:26] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[15:03:26] [Worker-Main-13/INFO]: Preparing spawn area: 0%
+[15:03:26] [Server thread/INFO]: Time elapsed: 165 ms
+[15:03:26] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[15:03:26] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[15:03:26] [Server thread/INFO]: Time elapsed: 51 ms
+[15:03:26] [Server thread/INFO]: [Chunky] Enabling Chunky v1.4.40
+[15:03:26] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
+[15:03:26] [Server thread/INFO]: Je gebruikt een server met beperkte API-functionaliteit. EssentialsX werkt nog steeds, maar sommige functies zijn mogelijk uitgeschakeld.
+[15:03:26] [Server thread/INFO]: Attempting to convert old kits in config.yml to new kits.yml
+[15:03:26] [Server thread/INFO]: No kits found to migrate.
+[15:03:26] [Server thread/INFO]: Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[15:03:26] [Server thread/INFO]: No provider found for SerializationProvider, but it is nullable
+[15:03:26] [Server thread/INFO]: Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[15:03:26] [Server thread/INFO]: Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[15:03:26] [Server thread/INFO]: Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[15:03:26] [Server thread/INFO]: Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[15:03:26] [Server thread/INFO]: Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[15:03:26] [Server thread/INFO]: Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[15:03:26] [Server thread/INFO]: Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[15:03:26] [Server thread/INFO]: Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[15:03:26] [Server thread/INFO]: Selected Reflection Server State Provider as the provider for ServerStateProvider
+[15:03:26] [Server thread/INFO]: Selected Bukkit Material Tag Provider as the provider for MaterialTagProvider
+[15:03:26] [Server thread/INFO]: Selected Reflection Known Commands Provider as the provider for KnownCommandsProvider
+[15:03:26] [Server thread/INFO]: No provider found for BiomeKeyProvider, but it is nullable
+[15:03:26] [Server thread/INFO]: Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[15:03:26] [Server thread/INFO]: Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[15:03:26] [Server thread/INFO]: Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[15:03:26] [Server thread/INFO]: Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[15:03:26] [Server thread/INFO]: Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[15:03:26] [Server thread/INFO]: No provider found for TickCountProvider, but it is nullable
+[15:03:26] [Server thread/INFO]: Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[15:03:26] [Server thread/INFO]: No provider found for ContainerProvider, but it is nullable
+[15:03:26] [Server thread/INFO]: Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[15:03:27] [Server thread/INFO]: Loaded 43880 items from items.json.
+[15:03:27] [Server thread/INFO]: Using locale nl_NL
+[15:03:27] [Server thread/INFO]: ServerListPingEvent: Spigot iterator API
+[15:03:27] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[15:03:27] [Server thread/WARN]: Detected supported permissions plugin LuckPerms without Vault installed.
+[15:03:27] [Server thread/WARN]: Features such as chat prefixes/suffixes and group-related functionality will not work until you install Vault.
+[15:03:27] [Server thread/INFO]: Using superperms-based permissions.
+[15:03:27] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.5-SNAPSHOT (b120-0a8cba0)
+[15:03:27] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.14+2339-43997ec
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[15:03:27] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[15:03:27] [Server thread/INFO]: [WorldGuard] Loading region data...
+[15:03:27] [Server thread/INFO]: [AuthMe] Enabling AuthMe v5.6.0-bCUSTOM
+[15:03:27] [Server thread/INFO]: [AuthMe] SQLite Setup finished
+[15:03:27] [Server thread/INFO]: [AuthMe] Hooked into LuckPerms!
+[15:03:27] [Server thread/INFO]: [AuthMe] Hooked successfully into Essentials
+[15:03:27] [Server thread/INFO]: [AuthMe] Essentials spawn file not found: 'C:\Users\Gebruiker\OneDrive\Bureaublad\V3T Server\plugins\Essentials\spawn.yml'
+[15:03:27] [Server thread/WARN]: [AuthMe] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[15:03:27] [Server thread/INFO]: [AuthMe] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[15:03:27] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.8.4-SNAPSHOT
+[15:03:28] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[15:03:28] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[15:03:28] [Server thread/INFO]: [Geyser-Spigot] 
+[15:03:28] [Server thread/INFO]: [Geyser-Spigot] Geyser versie 2.8.4-b944 (git-master-71803c0) wordt geladen
+[15:03:28] [Server thread/INFO]: [Geyser-Spigot] 
+[15:03:28] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[15:03:30] [GeyserServer-3-1/INFO]: [Geyser-Spigot] Geyser is gestart op UDP-poort 19132
+[15:03:30] [Server thread/INFO]: [Geyser-Spigot] Klaar (1,892s)! Voer /geyser help uit voor help!
+[15:03:30] [Server thread/INFO]: Done (5.770s)! For help, type "help"
+[15:03:30] [Craft Scheduler Thread - 2/INFO]: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[15:03:30] [Craft Scheduler Thread - 2/WARN]: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[15:03:30] [Craft Scheduler Thread - 2/INFO]: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[15:03:30] [Craft Scheduler Thread - 0/INFO]: §6Versie-informatie ophalen...
+[15:03:30] [Craft Scheduler Thread - 2/WARN]: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (Het systeem kan het opgegeven bestand niet vinden)
+[15:03:32] [pool-10-thread-1/WARN]: [floodgate] 
+**********************************
+* You specified an empty prefix in your Floodgate config for Bedrock players!
+* Should a Java player join and a Bedrock player join with the same username, unwanted results and conflicts will happen!
+* We strongly recommend using . as the prefix, but other alternatives that will not conflict include: +, - and *
+**********************************
+[15:03:43] [Server thread/INFO]: [0;31;1mUsage: /login <password>[m
+[15:09:30] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[15:09:30] [localSession-7-2/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[15:09:32] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[15:09:32] [Server thread/INFO]: Lucieduuk joined the game
+[15:09:32] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 9 at ([world]-526.30001, 65.0, 1681.1372)
+[15:09:52] [Craft Scheduler Thread - 9/INFO]: [AuthMe] Lucieduuk logged in 62.238.143.84
+[15:10:35] [Server thread/INFO]: Lucieduuk issued server command: /home farm
+[15:16:35] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[15:16:35] [Server thread/WARN]: Lucieduuk moved too quickly! -228.80001000000004,18.0,-390.16100000000006
+[15:17:51] [Server thread/INFO]: Lucieduuk issued server command: /home farm
+[15:23:01] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[15:23:17] [Server thread/INFO]: Lucieduuk issued server command: /home farm
+[15:23:17] [Server thread/WARN]: Lucieduuk moved too quickly! 242.42499999999995,-33.0,385.7174
+[15:23:17] [Server thread/WARN]: Lucieduuk moved too quickly! 242.42499999999995,-33.0,385.7174
+[15:23:17] [Server thread/WARN]: Lucieduuk moved too quickly! 242.42499999999995,-33.0,385.7174
+[15:23:17] [Server thread/WARN]: Lucieduuk moved too quickly! 242.42499999999995,-33.0,385.7174
+[15:23:17] [Server thread/WARN]: Lucieduuk moved too quickly! 242.42499999999995,-33.0,385.7174
+[15:23:17] [Server thread/WARN]: Lucieduuk moved too quickly! 242.42499999999995,-33.0,385.7174
+[15:23:17] [Server thread/WARN]: Lucieduuk moved too quickly! 242.42499999999995,-33.0,385.7174
+[15:23:17] [Server thread/WARN]: Lucieduuk moved too quickly! 242.42499999999995,-33.0,385.7174
+[15:23:17] [Server thread/WARN]: Lucieduuk moved too quickly! 242.42499999999995,-33.0,385.7174
+[15:23:17] [Server thread/WARN]: Lucieduuk moved too quickly! 242.42499999999995,-33.0,385.7174
+[15:26:42] [Server thread/INFO]: Lucieduuk issued server command: /home farm
+[15:26:42] [Server thread/WARN]: Lucieduuk moved too quickly! -1.199989999999957,-13.0,4.092799999999897
+[15:26:42] [Server thread/WARN]: Lucieduuk moved too quickly! 1.199989999999957,13.0,-4.038999999999987
+[15:29:39] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[15:29:39] [Server thread/WARN]: Lucieduuk moved too quickly! -237.20605,18.0,-389.80000999999993
+[15:30:41] [Server thread/INFO]: Lucieduuk issued server command: /home farm
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:30:41] [Server thread/WARN]: Lucieduuk moved too quickly! 241.80001000000004,-33.0,385.63699999999994
+[15:32:06] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[15:32:06] [Server thread/WARN]: Lucieduuk moved too quickly! -236.86346000000003,18.0,-390.1785
+[15:32:31] [Server thread/INFO]: Lucieduuk issued server command: /home farm
+[15:32:31] [Server thread/WARN]: Lucieduuk moved too quickly! 242.38459999999998,-33.0,384.48890000000006
+[15:37:03] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[15:37:03] [Server thread/WARN]: Lucieduuk moved too quickly! -229.86210000000005,32.0,-388.80729999999994
+[15:37:21] [Server thread/INFO]: Lucieduuk issued server command: /home farm
+[15:37:21] [Server thread/WARN]: Lucieduuk moved too quickly! 242.82117000000005,-33.0,384.81809999999996
+[15:37:21] [Server thread/WARN]: Lucieduuk moved too quickly! 242.82117000000005,-33.0,384.81809999999996
+[15:37:21] [Server thread/WARN]: Lucieduuk moved too quickly! 242.82117000000005,-33.0,384.81809999999996
+[15:37:21] [Server thread/WARN]: Lucieduuk moved too quickly! 242.82117000000005,-33.0,384.81809999999996
+[15:37:21] [Server thread/WARN]: Lucieduuk moved too quickly! 242.82117000000005,-33.0,384.81809999999996
+[15:37:21] [Server thread/WARN]: Lucieduuk moved too quickly! 242.82117000000005,-33.0,384.81809999999996
+[15:39:04] [Server thread/INFO]: Lucieduuk issued server command: /home farm
+[15:39:29] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens Bedrock client heeft een time-out
+[15:39:29] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[15:39:29] [Server thread/INFO]: Lucieduuk lost connection: Disconnected
+[15:39:29] [Server thread/INFO]: Lucieduuk left the game
+[15:39:34] [connectionLostChecker-1/ERROR]: [floodgate] [debug] Got an error
+com.google.gson.JsonSyntaxException: Expected a com.google.gson.JsonObject but was com.google.gson.JsonPrimitive; at path $
+	at com.google.gson.internal.bind.TypeAdapters$34$1.read(TypeAdapters.java:1152) ~[gson-2.11.0.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1361) ~[gson-2.11.0.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1262) ~[gson-2.11.0.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1171) ~[gson-2.11.0.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1107) ~[gson-2.11.0.jar:?]
+	at org.geysermc.floodgate.skin.SkinUploadSocket.onClose(SkinUploadSocket.java:155) ~[?:?]
+	at org.java_websocket.client.WebSocketClient.onWebsocketClose(WebSocketClient.java:663) ~[?:?]
+	at org.java_websocket.WebSocketImpl.closeConnection(WebSocketImpl.java:552) ~[?:?]
+	at org.java_websocket.WebSocketImpl.closeConnection(WebSocketImpl.java:576) ~[?:?]
+	at org.java_websocket.AbstractWebSocket.executeConnectionLostDetection(AbstractWebSocket.java:232) ~[?:?]
+	at org.java_websocket.AbstractWebSocket.access$200(AbstractWebSocket.java:43) ~[?:?]
+	at org.java_websocket.AbstractWebSocket$1.run(AbstractWebSocket.java:203) ~[?:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
 	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
-Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
-	... 8 more
-[21:40:33] [Server thread/INFO]: [dynmap] Loading dynmap v3.7-SNAPSHOT-968
-[21:40:33] [Server thread/INFO]: [dynmap] version=4534-Spigot-7c52c66-65f1f11 (MC: 1.21.8)
-[21:40:33] [Server thread/ERROR]: [dynmap] Cannot find [Lnet.minecraft.server.BiomeBase;
-[21:40:33] [Server thread/ERROR]: [dynmap] Cannot find net.minecraft.server.BiomeStorage
-[21:40:33] [Server thread/ERROR]: [dynmap] Unable to find method getHandle for org.bukkit.craftbukkit.v1_21_R5.CraftChunk
-[21:40:33] [Server thread/ERROR]: [dynmap] Unable to find method getValue for com.mojang.authlib.properties.Property
-[21:40:33] [Server thread/ERROR]: [dynmap] Error loading org.dynmap.bukkit.helper.BukkitVersionHelperCB
-java.lang.reflect.InvocationTargetException: null
-	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:74) ~[?:?]
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[?:?]
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[?:?]
-	at org.dynmap.bukkit.Helper.loadVersionHelper(Helper.java:15) ~[?:?]
-	at org.dynmap.bukkit.Helper.getHelper(Helper.java:109) ~[?:?]
-	at org.dynmap.bukkit.DynmapPlugin.onLoad(DynmapPlugin.java:900) ~[?:?]
-	at org.bukkit.craftbukkit.v1_21_R5.CraftServer.loadPlugins(CraftServer.java:473) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.dedicated.DedicatedServer.e(DedicatedServer.java:242) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.MinecraftServer.y(MinecraftServer.java:1007) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:328) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+[15:50:53] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[15:50:53] [localSession-7-3/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[15:50:53] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[15:50:53] [Server thread/INFO]: Lucieduuk joined the game
+[15:50:53] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 5073 at ([world]-526.8979532252831, 67.0, 1681.596887054408)
+[15:51:12] [User Authenticator #1/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[15:51:17] [Server thread/INFO]: Boas joined the game
+[15:51:17] [Server thread/INFO]: Boas[/62.45.221.73:56411] logged in with entity id 5257 at ([world]-471.1878081345473, 64.0, 1436.25763760682)
+[15:51:21] [Craft Scheduler Thread - 19/INFO]: [AuthMe] Lucieduuk used the wrong password
+[15:51:21] [Server thread/INFO]: Lucieduuk lost connection: Wrong password!
+[15:51:21] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[15:51:21] [localSession-7-3/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens §r§cWrong password!
+[15:51:21] [Server thread/INFO]: Lucieduuk left the game.
+[15:51:32] [Craft Scheduler Thread - 20/INFO]: [AuthMe] Boas logged in 62.45.221.73
+[15:52:10] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[15:52:10] [localSession-7-4/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[15:52:10] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[15:52:10] [Server thread/INFO]: Lucieduuk joined the game
+[15:52:10] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 5466 at ([world]-526.89795, 67.0, 1681.5969)
+[15:52:40] [Server thread/INFO]: Lucieduuk lost connection: Login timeout exceeded, you have been kicked from the server, please try again!
+[15:52:40] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[15:52:40] [localSession-7-4/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens §r§4Login timeout exceeded, you have been kicked from the server, please try again!
+[15:52:40] [Server thread/INFO]: Lucieduuk left the game.
+[15:53:25] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[15:53:25] [localSession-7-1/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[15:53:25] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[15:53:25] [Server thread/INFO]: Lucieduuk joined the game
+[15:53:25] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 5751 at ([world]-526.07874, 67.0, 1681.69999)
+[15:53:41] [Server thread/INFO]: Boas issued server command: /home bed
+[15:53:48] [Craft Scheduler Thread - 22/INFO]: [AuthMe] Lucieduuk logged in 62.238.143.84
+[15:55:18] [Server thread/INFO]: Boas issued server command: /home base
+[15:55:32] [Server thread/INFO]: Boas issued server command: /home eehh
+[15:55:38] [Server thread/INFO]: Boas issued server command: /home bed
+[15:58:12] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens Bedrock client heeft een time-out
+[15:58:12] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[15:58:12] [Server thread/INFO]: Lucieduuk lost connection: Disconnected
+[15:58:12] [Server thread/INFO]: Lucieduuk left the game
+[15:58:14] [connectionLostChecker-1/ERROR]: [floodgate] [debug] Got an error
+com.google.gson.JsonSyntaxException: Expected a com.google.gson.JsonObject but was com.google.gson.JsonPrimitive; at path $
+	at com.google.gson.internal.bind.TypeAdapters$34$1.read(TypeAdapters.java:1152) ~[gson-2.11.0.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1361) ~[gson-2.11.0.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1262) ~[gson-2.11.0.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1171) ~[gson-2.11.0.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1107) ~[gson-2.11.0.jar:?]
+	at org.geysermc.floodgate.skin.SkinUploadSocket.onClose(SkinUploadSocket.java:155) ~[?:?]
+	at org.java_websocket.client.WebSocketClient.onWebsocketClose(WebSocketClient.java:663) ~[?:?]
+	at org.java_websocket.WebSocketImpl.closeConnection(WebSocketImpl.java:552) ~[?:?]
+	at org.java_websocket.WebSocketImpl.closeConnection(WebSocketImpl.java:576) ~[?:?]
+	at org.java_websocket.AbstractWebSocket.executeConnectionLostDetection(AbstractWebSocket.java:232) ~[?:?]
+	at org.java_websocket.AbstractWebSocket.access$200(AbstractWebSocket.java:43) ~[?:?]
+	at org.java_websocket.AbstractWebSocket$1.run(AbstractWebSocket.java:203) ~[?:?]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?]
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358) ~[?:?]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
 	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
-Caused by: java.lang.IllegalArgumentException: Error initializing dynmap - bukkit version incompatible!
-	at org.dynmap.bukkit.helper.BukkitVersionHelperGeneric.<init>(BukkitVersionHelperGeneric.java:166) ~[?:?]
-	at org.dynmap.bukkit.helper.BukkitVersionHelperCB.<init>(BukkitVersionHelperCB.java:44) ~[?:?]
-	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
-	... 10 more
-[21:40:33] [Server thread/INFO]: [dynmap] Mod Support API available
-[21:40:33] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser-Spigot v2.8.4-SNAPSHOT
-[21:40:34] [Server thread/INFO]: [Geyser-Spigot] Extensies laden...
-[21:40:34] [Server thread/INFO]: [Geyser-Spigot] 0 extensie(s) geladen
-[21:40:34] [Server thread/INFO]: [Chunky] Loading Chunky v1.4.40
-[21:40:34] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[21:40:34] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[21:40:34] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[21:40:34] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[21:40:34] [Server thread/INFO]: Preparing level "world"
-[21:40:34] [Server thread/INFO]: -------- World Settings For [world] --------
-[21:40:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[21:40:34] [Server thread/INFO]: Item Merge Radius: 2.5
-[21:40:34] [Server thread/INFO]: Item Despawn Rate: 6000
-[21:40:34] [Server thread/INFO]: View Distance: 10
-[21:40:34] [Server thread/INFO]: Simulation Distance: 10
-[21:40:34] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
-[21:40:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[21:40:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[21:40:34] [Server thread/INFO]: Max TNT Explosions: 100
-[21:40:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Cane Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Melon Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Beetroot Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Carrot Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Potato Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Vine Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Bamboo Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Kelp Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: CaveVines Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
-[21:40:34] [Server thread/INFO]: Mob Spawn Range: 6
-[21:40:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
-[21:40:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
-[21:40:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[21:40:34] [Server thread/INFO]: Experience Merge Radius: 3.0
-[21:40:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
-[21:40:34] [Server thread/INFO]: -------- World Settings For [world_nether] --------
-[21:40:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[21:40:34] [Server thread/INFO]: Item Merge Radius: 2.5
-[21:40:34] [Server thread/INFO]: Item Despawn Rate: 6000
-[21:40:34] [Server thread/INFO]: View Distance: 10
-[21:40:34] [Server thread/INFO]: Simulation Distance: 10
-[21:40:34] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
-[21:40:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[21:40:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[21:40:34] [Server thread/INFO]: Max TNT Explosions: 100
-[21:40:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Cane Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Melon Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Beetroot Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Carrot Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Potato Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Vine Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Bamboo Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Kelp Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: CaveVines Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
-[21:40:34] [Server thread/INFO]: Mob Spawn Range: 6
-[21:40:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
-[21:40:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
-[21:40:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[21:40:34] [Server thread/INFO]: Experience Merge Radius: 3.0
-[21:40:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
-[21:40:34] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
-[21:40:34] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[21:40:34] [Server thread/INFO]: Item Merge Radius: 2.5
-[21:40:34] [Server thread/INFO]: Item Despawn Rate: 6000
-[21:40:34] [Server thread/INFO]: View Distance: 10
-[21:40:34] [Server thread/INFO]: Simulation Distance: 10
-[21:40:34] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
-[21:40:34] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[21:40:34] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[21:40:34] [Server thread/INFO]: Max TNT Explosions: 100
-[21:40:34] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Cane Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Melon Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Beetroot Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Carrot Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Potato Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Vine Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Bamboo Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Kelp Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: CaveVines Growth Modifier: 100%
-[21:40:34] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
-[21:40:34] [Server thread/INFO]: Mob Spawn Range: 6
-[21:40:34] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
-[21:40:34] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
-[21:40:34] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[21:40:34] [Server thread/INFO]: Experience Merge Radius: 3.0
-[21:40:34] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
-[21:40:34] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[21:40:35] [Worker-Main-13/INFO]: Preparing spawn area: 0%
-[21:40:35] [Worker-Main-13/INFO]: Preparing spawn area: 0%
-[21:40:35] [Server thread/INFO]: Time elapsed: 717 ms
-[21:40:35] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
-[21:40:35] [Worker-Main-1/INFO]: Preparing spawn area: 0%
-[21:40:35] [Server thread/INFO]: Time elapsed: 183 ms
-[21:40:35] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
-[21:40:35] [Worker-Main-6/INFO]: Preparing spawn area: 0%
-[21:40:35] [Server thread/INFO]: Time elapsed: 58 ms
-[21:40:35] [Server thread/INFO]: [dynmap] Enabling dynmap v3.7-SNAPSHOT-968
-[21:40:35] [Server thread/INFO]: [dynmap] Dynmap is disabled (unsupported platform)
-[21:40:35] [Server thread/ERROR]: Error occurred while enabling dynmap v3.7-SNAPSHOT-968 (Is it up to date?)
-java.lang.NullPointerException: Cannot invoke "org.dynmap.DynmapCore.disableCore()" because "this.core" is null
-	at org.dynmap.bukkit.DynmapPlugin.onDisable(DynmapPlugin.java:1094) ~[?:?]
-	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:269) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
-	at org.dynmap.bukkit.DynmapPlugin.onEnable(DynmapPlugin.java:916) ~[?:?]
-	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:267) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
-	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:342) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
-	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:492) ~[spigot-api-1.21.8-R0.1-SNAPSHOT.jar:?]
-	at org.bukkit.craftbukkit.v1_21_R5.CraftServer.enablePlugin(CraftServer.java:579) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at org.bukkit.craftbukkit.v1_21_R5.CraftServer.enablePlugins(CraftServer.java:493) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:652) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:437) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.dedicated.DedicatedServer.e(DedicatedServer.java:275) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.MinecraftServer.y(MinecraftServer.java:1007) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
-	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:328) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+[15:58:25] [WebSocketConnectReadThread-372/WARN]: [Geyser-Spigot] Unable to resolve the skin api! This can be caused by your connection or the skin api being unreachable. Host is onbekend (api.geysermc.org)
+[15:58:32] [Server thread/INFO]: Boas lost connection: Timed out
+[15:58:32] [Server thread/INFO]: Boas left the game
+[15:58:37] [WebSocketConnectReadThread-373/WARN]: [Geyser-Spigot] Unable to resolve the skin api! This can be caused by your connection or the skin api being unreachable. Host is onbekend (api.geysermc.org)
+[15:58:42] [User Authenticator #2/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[15:58:43] [Server thread/INFO]: Boas joined the game
+[15:58:43] [Server thread/INFO]: Boas[/62.45.221.73:56536] logged in with entity id 7164 at ([world]-461.3941542809242, 73.0, 1419.0236307226985)
+[15:58:43] [ForkJoinPool.commonPool-worker-23/WARN]: [Geyser-Spigot] Unable to resolve Geyser api! Cannot check for Geyser updates.
+[15:58:51] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[15:58:51] [localSession-7-2/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[15:58:52] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[15:58:52] [Server thread/INFO]: Lucieduuk joined the game
+[15:58:52] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 7328 at ([world]-485.36682, 80.0, 1518.6511)
+[15:59:12] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[15:59:12] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens Bedrock client heeft een time-out
+[15:59:12] [Server thread/INFO]: Lucieduuk lost connection: Disconnected
+[15:59:12] [Server thread/INFO]: Lucieduuk left the game
+[15:59:13] [Server thread/INFO]: Boas lost connection: Login timeout exceeded, you have been kicked from the server, please try again!
+[15:59:13] [Server thread/INFO]: Boas left the game.
+[15:59:19] [User Authenticator #3/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[15:59:20] [Server thread/INFO]: Boas joined the game
+[15:59:20] [Server thread/INFO]: Boas[/62.45.221.73:56781] logged in with entity id 7388 at ([world]-461.3941542809242, 73.0, 1419.0236307226985)
+[15:59:29] [Craft Scheduler Thread - 25/INFO]: [AuthMe] Boas logged in 62.45.221.73
+[15:59:43] [User Authenticator #4/INFO]: UUID of player daanmal is 704c94c1-b651-3f22-94ef-66fea9b7c5f8
+[15:59:44] [Server thread/INFO]: daanmal joined the game
+[15:59:44] [Server thread/INFO]: daanmal[/62.238.138.18:58815] logged in with entity id 7627 at ([world]-1089.3263813436108, 64.0, 2212.357795706216)
+[15:59:52] [Craft Scheduler Thread - 23/INFO]: [AuthMe] daanmal logged in 62.238.138.18
+[16:00:02] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[16:00:02] [localSession-7-3/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[16:00:02] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[16:00:02] [Server thread/INFO]: Lucieduuk joined the game
+[16:00:02] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 7866 at ([world]-485.36682, 80.0, 1518.6511)
+[16:00:29] [Craft Scheduler Thread - 25/INFO]: [AuthMe] Lucieduuk logged in 62.238.143.84
+[16:01:22] [Server thread/INFO]: Lucieduuk issued server command: /home farm
+[16:01:22] [Server thread/WARN]: Lucieduuk moved too quickly! 8.802900000000022,-24.0,10.826299999999947
+[16:01:22] [Server thread/WARN]: Lucieduuk moved too quickly! 8.802900000000022,-24.0,10.826299999999947
+[16:03:09] [Server thread/INFO]: Boas issued server command: /home bed
+[16:03:25] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[16:03:25] [Server thread/WARN]: Lucieduuk moved too quickly! -254.55835000000002,15.0,-384.22669999999994
+[16:03:25] [Server thread/WARN]: Lucieduuk moved too quickly! -254.55835000000002,15.0,-384.22669999999994
+[16:03:25] [Server thread/WARN]: Lucieduuk moved too quickly! -254.55835000000002,15.0,-384.22669999999994
+[16:03:25] [Server thread/WARN]: Lucieduuk moved too quickly! -254.55835000000002,15.0,-384.22669999999994
+[16:03:25] [Server thread/WARN]: Lucieduuk moved too quickly! -254.55835000000002,15.0,-384.22669999999994
+[16:03:25] [Server thread/WARN]: Lucieduuk moved too quickly! -254.55835000000002,15.0,-384.22669999999994
+[16:03:26] [Server thread/WARN]: Lucieduuk moved too quickly! -254.55835000000002,15.0,-384.22669999999994
+[16:04:38] [Server thread/INFO]: Lucieduuk issued server command: /home farm
+[16:05:05] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:05] [Server thread/WARN]: Lucieduuk moved too quickly! -232.69439999999997,33.0,-392.0911000000001
+[16:05:45] [Server thread/INFO]: Lucieduuk issued server command: /home boas
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:05:45] [Server thread/WARN]: Lucieduuk moved too quickly! 255.48630000000003,-9.0,116.20209999999997
+[16:06:18] [Server thread/WARN]: Lucieduuk moved wrongly!
+[16:06:33] [Server thread/INFO]: Boas issued server command: /sethome wheat farm
+[16:06:36] [Server thread/INFO]: Boas issued server command: /home base
+[16:06:36] [Server thread/WARN]: Boas moved too quickly! 24.913935592208134,-13.0,5.590717496649631
+[16:07:00] [Server thread/INFO]: Boas issued server command: /home wheat farm
+[16:10:41] [Server thread/INFO]: Boas issued server command: /sethome farm
+[16:10:56] [Server thread/INFO]: Boas issued server command: /sethome farm
+[16:11:29] [Server thread/INFO]: Boas issued server command: /home base
+[16:12:50] [Async Chat Thread - #2/INFO]: <[0;31;22mdaanmal[m> mag ik van iemand een redstone block[m
+[16:13:03] [Async Chat Thread - #1/INFO]: <Lucieduuk> dat heb ik niet sorry[m
+[16:14:12] [Server thread/INFO]: Boas issued server command: /home base
+[16:14:17] [Server thread/INFO]: Boas issued server command: /home farm
+[16:15:22] [Server thread/INFO]: Boas issued server command: /home base]
+[16:15:25] [Server thread/INFO]: Boas issued server command: /home base
+[16:15:43] [Server thread/INFO]: Boas issued server command: /tp Boas Lucieduuk
+[16:16:38] [Server thread/INFO]: Boas issued server command: /tp Boas Lucieduuk
+[16:17:39] [Server thread/INFO]: Boas issued server command: /vanish Boas
+[16:17:43] [Server thread/INFO]: Boas issued server command: /vanish Boas
+[16:17:54] [Server thread/INFO]: Boas issued server command: /home base
+[16:18:28] [Server thread/INFO]: Named entity Armadillo['frenkie'/8790, l='ServerLevel[world]', x=-767.09, y=65.00, z=1296.24] died: frenkie fell off some vines
+[16:18:28] [Server thread/INFO]: Lucieduuk fell off some vines
+[16:18:39] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[16:18:39] [Server thread/WARN]: Lucieduuk moved too quickly! 221.34973000000002,19.9375,505.79780000000005
+[16:19:06] [Server thread/INFO]: Boas issued server command: /home base
+[16:19:10] [Server thread/INFO]: Boas issued server command: /home farm
+[16:19:53] [Server thread/INFO]: Boas issued server command: /home base
+[16:22:35] [Server thread/INFO]: Boas issued server command: /home farm
+[16:23:34] [Server thread/INFO]: Boas issued server command: /home base
+[16:24:25] [Server thread/INFO]: Boas issued server command: /home farm
+[16:24:50] [Server thread/INFO]: Boas issued server command: /home base
+[16:25:36] [Server thread/INFO]: Boas issued server command: /home farm
+[16:27:04] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[16:27:04] [Server thread/WARN]: Lucieduuk moved too quickly! -45.95905000000005,19.0,-9.363900000000058
+[16:27:04] [Server thread/WARN]: Lucieduuk moved too quickly! -45.95905000000005,19.0,-9.363900000000058
+[16:27:04] [Server thread/WARN]: Lucieduuk moved too quickly! -45.95905000000005,19.0,-9.363900000000058
+[16:27:04] [Server thread/WARN]: Lucieduuk moved too quickly! -45.95905000000005,19.0,-9.363900000000058
+[16:27:04] [Server thread/WARN]: Lucieduuk moved too quickly! -45.95905000000005,19.0,-9.363900000000058
+[16:28:07] [Server thread/INFO]: Boas issued server command: /home farm
+[16:28:09] [Server thread/INFO]: Boas issued server command: /home base
+[16:28:09] [Server thread/WARN]: Boas moved too quickly! 22.0,-12.0,11.0
+[16:29:40] [Server thread/WARN]: Lucieduuk moved wrongly!
+[16:29:47] [Server thread/INFO]: Boas issued server command: /home farm
+[16:29:57] [Server thread/INFO]: Boas issued server command: /home base
+[16:32:41] [Server thread/WARN]: Lucieduuk was kicked for floating too long!
+[16:32:41] [Server thread/INFO]: Lucieduuk lost connection: Flying is not enabled on this server
+[16:32:41] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[16:32:41] [localSession-7-3/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens Flying is not enabled on this server
+[16:32:41] [Server thread/INFO]: Lucieduuk left the game.
+[16:32:41] [Server thread/WARN]: handleDisconnection() called twice
+[16:33:21] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[16:33:21] [localSession-7-4/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[16:33:21] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[16:33:21] [Server thread/INFO]: Lucieduuk joined the game
+[16:33:21] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 19643 at ([world_nether]-139.2739, 37.81290757981593, 124.70767)
+[16:33:30] [Server thread/WARN]: Lucieduuk was kicked for floating too long!
+[16:33:30] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[16:33:30] [Server thread/INFO]: Lucieduuk lost connection: Flying is not enabled on this server
+[16:33:30] [localSession-7-4/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens Flying is not enabled on this server
+[16:33:30] [Server thread/INFO]: Lucieduuk left the game.
+[16:33:30] [Server thread/WARN]: handleDisconnection() called twice
+[16:34:14] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[16:34:14] [localSession-7-1/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[16:34:15] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[16:34:15] [Server thread/INFO]: Lucieduuk joined the game
+[16:34:15] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 19826 at ([world_nether]-139.2739, 34.027195835283536, 124.70767)
+[16:34:17] [Server thread/INFO]: Boas issued server command: /tp Lucieduuk Boas
+[16:34:35] [Craft Scheduler Thread - 34/INFO]: [AuthMe] Lucieduuk logged in 62.238.143.84
+[16:34:48] [Server thread/INFO]: Boas issued server command: /home bed
+[16:35:03] [Netty Server IO #0/ERROR]: Error sending packet clientbound/minecraft:disconnect
+io.netty.handler.codec.EncoderException: Sending unknown packet 'clientbound/minecraft:disconnect'
+	at net.minecraft.network.codec.IdDispatchCodec.a(SourceFile:50) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.network.codec.IdDispatchCodec.encode(SourceFile:14) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.network.PacketEncoder.a(SourceFile:26) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.network.PacketEncoder.encode(SourceFile:12) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:107) ~[netty-codec-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:893) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite(AbstractChannelHandlerContext.java:875) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:984) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:868) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.ChannelOutboundHandlerAdapter.write(ChannelOutboundHandlerAdapter.java:113) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at net.minecraft.network.NetworkManager$2.write(NetworkManager.java:543) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:893) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWriteAndFlush(AbstractChannelHandlerContext.java:956) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:982) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.writeAndFlush(AbstractChannelHandlerContext.java:950) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.writeAndFlush(AbstractChannelHandlerContext.java:1000) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.DefaultChannelPipeline.writeAndFlush(DefaultChannelPipeline.java:974) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannel.writeAndFlush(AbstractChannel.java:305) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at net.minecraft.network.NetworkManager.c(NetworkManager.java:375) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.network.NetworkManager.b(NetworkManager.java:364) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.network.NetworkManager.a(NetworkManager.java:342) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.network.NetworkManager.a(NetworkManager.java:336) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at net.minecraft.network.NetworkManager.exceptionCaught(NetworkManager.java:171) ~[spigot-1.21.8-R0.1-SNAPSHOT.jar:4534-Spigot-7c52c66-65f1f11]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:346) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:325) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireExceptionCaught(AbstractChannelHandlerContext.java:317) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.exceptionCaught(DefaultChannelPipeline.java:1324) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:346) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.invokeExceptionCaught(AbstractChannelHandlerContext.java:325) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.DefaultChannelPipeline.fireExceptionCaught(DefaultChannelPipeline.java:856) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.handleReadException(AbstractNioByteChannel.java:125) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:177) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) ~[netty-common-4.1.118.Final.jar:4.1.118.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.118.Final.jar:4.1.118.Final]
 	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
-[21:40:35] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.8.4-SNAPSHOT
-[21:40:36] [Server thread/INFO]: [Chunky] Enabling Chunky v1.4.40
-[21:40:36] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[21:40:37] [Server thread/INFO]: [Geyser-Spigot] ******************************************
-[21:40:37] [Server thread/INFO]: [Geyser-Spigot] 
-[21:40:37] [Server thread/INFO]: [Geyser-Spigot] Geyser versie 2.8.4-b944 (git-master-71803c0) wordt geladen
-[21:40:37] [Server thread/INFO]: [Geyser-Spigot] 
-[21:40:37] [Server thread/INFO]: [Geyser-Spigot] ******************************************
-[21:40:39] [GeyserServer-3-1/INFO]: [Geyser-Spigot] Geyser is gestart op UDP-poort 19132
-[21:40:39] [Server thread/INFO]: [Geyser-Spigot] Klaar (2,138s)! Voer /geyser help uit voor help!
-[21:40:39] [Server thread/INFO]: Done (4.926s)! For help, type "help"
-[21:44:30] [User Authenticator #1/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
-[21:44:32] [Server thread/INFO]: Boas joined the game
-[21:44:32] [Server thread/INFO]: Boas[/62.45.136.213:59181] logged in with entity id 2 at ([world]-1079.9750499409295, 121.11813573259002, 839.7133985254299)
-[21:45:21] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
-[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 736 -1070 69 751 minecraft:grass_block[snowy=false]
-[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 128 block(s)]
-[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 726 -1070 69 735 minecraft:grass_block[snowy=false]
-[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 80 block(s)]
-[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 752 -1070 69 767 minecraft:grass_block[snowy=false]
-[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 123 block(s)]
-[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 768 -1070 69 783 minecraft:grass_block[snowy=false]
-[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 123 block(s)]
-[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 784 -1070 69 799 minecraft:grass_block[snowy=false]
-[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 120 block(s)]
-[21:45:21] [Server thread/INFO]: Boas issued server command: /fill -1070 62 800 -1070 69 806 minecraft:grass_block[snowy=false]
-[21:45:21] [Server thread/INFO]: [Boas: Successfully filled 49 block(s)]
-[21:45:25] [User Authenticator #2/INFO]: UUID of player JammmieW is c772f9e9-aa16-3709-a71f-4155f3cadf9b
-[21:45:26] [Server thread/INFO]: JammmieW joined the game
-[21:45:26] [Server thread/INFO]: JammmieW[/62.45.119.163:15364] logged in with entity id 416 at ([world]-985.5, 66.0, 783.5)
-[21:45:29] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
-[21:45:29] [Server thread/INFO]: Boas issued server command: /fill -1056 63 721 -1041 70 721 minecraft:grass_block[snowy=false]
-[21:45:29] [Server thread/INFO]: [Boas: Successfully filled 127 block(s)]
-[21:45:29] [Server thread/INFO]: Boas issued server command: /fill -1040 63 721 -1040 70 721 minecraft:grass_block[snowy=false]
-[21:45:29] [Server thread/INFO]: [Boas: Successfully filled 8 block(s)]
-[21:47:27] [Server thread/INFO]: Boas issued server command: /gamemode creative JammmieW
-[21:47:27] [Server thread/INFO]: [Boas: Set JammmieW's game mode to Creative Mode]
-[21:48:33] [Server thread/INFO]: Boas lost connection: Disconnected
-[21:48:33] [Server thread/INFO]: Boas left the game
-[21:49:55] [User Authenticator #3/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
-[21:49:55] [Server thread/INFO]: Boas joined the game
-[21:49:55] [Server thread/INFO]: Boas[/62.45.136.213:59023] logged in with entity id 1933 at ([world]-1048.59931618754, 117.01842865611489, 803.8785248369269)
-[21:50:19] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
-[21:50:19] [Server thread/INFO]: Boas issued server command: /fill -1056 62 800 -1055 68 810 minecraft:grass_block[snowy=false]
-[21:50:19] [Server thread/INFO]: [Boas: Successfully filled 132 block(s)]
-[21:50:19] [Server thread/INFO]: Boas issued server command: /fill -1070 62 800 -1057 68 810 minecraft:grass_block[snowy=false]
-[21:50:19] [Server thread/INFO]: [Boas: Successfully filled 935 block(s)]
-[21:50:19] [Server thread/INFO]: Boas issued server command: /fill -1056 62 798 -1055 68 799 minecraft:grass_block[snowy=false]
-[21:50:19] [Server thread/INFO]: [Boas: Successfully filled 24 block(s)]
-[21:50:19] [Server thread/INFO]: Boas issued server command: /fill -1070 62 798 -1057 68 799 minecraft:grass_block[snowy=false]
-[21:50:19] [Server thread/INFO]: [Boas: Successfully filled 170 block(s)]
-[21:50:24] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
-[21:50:24] [Server thread/INFO]: Boas issued server command: /fill -1056 62 800 -1055 68 810 minecraft:air
-[21:50:24] [Server thread/INFO]: [Boas: Successfully filled 154 block(s)]
-[21:50:24] [Server thread/INFO]: Boas issued server command: /fill -1070 62 800 -1057 68 810 minecraft:air
-[21:50:24] [Server thread/INFO]: [Boas: Successfully filled 1078 block(s)]
-[21:50:24] [Server thread/INFO]: Boas issued server command: /fill -1056 62 798 -1055 68 799 minecraft:air
-[21:50:24] [Server thread/INFO]: [Boas: Successfully filled 28 block(s)]
-[21:50:24] [Server thread/INFO]: Boas issued server command: /fill -1070 62 798 -1057 68 799 minecraft:air
-[21:50:24] [Server thread/INFO]: [Boas: Successfully filled 196 block(s)]
-[21:50:28] [Server thread/INFO]: JammmieW issued server command: /seed
-[21:50:35] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
-[21:50:35] [Server thread/INFO]: Boas issued server command: /fill -1056 61 798 -1055 62 799 minecraft:grass_block[snowy=false]
-[21:50:35] [Server thread/INFO]: [Boas: Successfully filled 8 block(s)]
-[21:50:35] [Server thread/INFO]: Boas issued server command: /fill -1056 61 800 -1055 62 811 minecraft:grass_block[snowy=false]
-[21:50:35] [Server thread/INFO]: [Boas: Successfully filled 46 block(s)]
-[21:50:35] [Server thread/INFO]: Boas issued server command: /fill -1070 61 798 -1057 62 799 minecraft:grass_block[snowy=false]
-[21:50:35] [Server thread/INFO]: [Boas: Successfully filled 56 block(s)]
-[21:50:35] [Server thread/INFO]: Boas issued server command: /fill -1070 61 800 -1057 62 811 minecraft:grass_block[snowy=false]
-[21:50:35] [Server thread/INFO]: [Boas: Successfully filled 323 block(s)]
-[21:50:37] [Server thread/INFO]: JammmieW issued server command: /seed
-[21:50:39] [Server thread/INFO]: Boas issued server command: /gamerule sendCommandFeedback
-[21:50:39] [Server thread/INFO]: Boas issued server command: /fill -1070 62 800 -1070 68 811 minecraft:grass_block[snowy=false]
-[21:50:39] [Server thread/INFO]: [Boas: Successfully filled 72 block(s)]
-[21:50:39] [Server thread/INFO]: Boas issued server command: /fill -1070 62 797 -1070 68 799 minecraft:grass_block[snowy=false]
-[21:50:39] [Server thread/INFO]: [Boas: Successfully filled 19 block(s)]
-[21:50:45] [Server thread/INFO]: Boas issued server command: /seed
-[21:50:52] [Server thread/INFO]: JammmieW issued server command: /seed
-[21:51:18] [Server thread/INFO]: Boas issued server command: /setblock -1044 62 812 minecraft:bedrock
-[21:51:18] [Server thread/INFO]: [Boas: Changed the block at -1044, 62, 812]
-[21:51:36] [Server thread/INFO]: Boas issued server command: /setblock -1043 62 807 minecraft:bedrock
-[21:51:36] [Server thread/INFO]: [Boas: Changed the block at -1043, 62, 807]
-[21:51:58] [Server thread/INFO]: Boas issued server command: /gamemode survival
-[21:51:58] [Server thread/INFO]: [Boas: Set own game mode to Survival Mode]
-[21:52:10] [Server thread/INFO]: Boas issued server command: /gamemode creative
-[21:52:10] [Server thread/INFO]: [Boas: Set own game mode to Creative Mode]
-[21:53:21] [Server thread/INFO]: Boas issued server command: /time set night
-[21:53:21] [Server thread/INFO]: [Boas: Set the time to 13000]
-[21:54:05] [Server thread/INFO]: JammmieW lost connection: Disconnected
-[21:54:05] [Server thread/INFO]: JammmieW left the game
-[21:55:27] [User Authenticator #4/INFO]: UUID of player JammmieW is c772f9e9-aa16-3709-a71f-4155f3cadf9b
-[21:55:27] [Server thread/INFO]: JammmieW joined the game
-[21:55:27] [Server thread/INFO]: JammmieW[/62.45.119.163:15486] logged in with entity id 3542 at ([world]-1012.1595574023811, 67.17900136792812, 783.00081826356)
-[21:56:21] [Server thread/INFO]: Boas issued server command: /setblock -1122 110 814
-[21:57:52] [Server thread/INFO]: JammmieW lost connection: Disconnected
-[21:57:52] [Server thread/INFO]: JammmieW left the game
-[21:57:53] [Server thread/INFO]: Boas issued server command: /setblock -1124 100 814 minecraft:bedrock
-[21:57:53] [Server thread/INFO]: [Boas: Changed the block at -1124, 100, 814]
-[21:59:00] [User Authenticator #5/INFO]: UUID of player daanmal is 704c94c1-b651-3f22-94ef-66fea9b7c5f8
-[21:59:01] [Server thread/INFO]: daanmal joined the game
-[21:59:01] [Server thread/INFO]: daanmal[/62.238.138.18:33984] logged in with entity id 4173 at ([world]-1058.6118817918023, 93.98180061677799, 726.2506375901064)
-[21:59:12] [Server thread/INFO]: daanmal issued server command: /tp daanmal Boas
-[21:59:12] [Server thread/INFO]: [daanmal: Teleported daanmal to Boas]
-[21:59:57] [User Authenticator #6/INFO]: UUID of player JammmieW is c772f9e9-aa16-3709-a71f-4155f3cadf9b
-[21:59:57] [Server thread/INFO]: JammmieW joined the game
-[21:59:57] [Server thread/INFO]: JammmieW[/62.45.119.163:15437] logged in with entity id 4328 at ([world]-1050.801620417064, 63.0, 794.5009553881368)
-[22:02:42] [Server thread/INFO]: Boas issued server command: /time set day
-[22:02:42] [Server thread/INFO]: [Boas: Set the time to 1000]
-[22:02:45] [Server thread/INFO]: Boas lost connection: Disconnected
-[22:02:45] [Server thread/INFO]: Boas left the game
-[22:03:48] [Server thread/INFO]: JammmieW issued server command: /seed
-[22:04:12] [Server thread/INFO]: JammmieW issued server command: /random
-[22:17:04] [Server thread/INFO]: daanmal issued server command: /time set noon
-[22:17:04] [Server thread/INFO]: [daanmal: Set the time to 6000]
-[22:17:11] [Server thread/INFO]: daanmal issued server command: /time set night
-[22:17:11] [Server thread/INFO]: [daanmal: Set the time to 13000]
-[22:20:13] [Server thread/INFO]: daanmal issued server command: /time set day
-[22:20:13] [Server thread/INFO]: [daanmal: Set the time to 1000]
-[22:20:18] [Server thread/INFO]: daanmal issued server command: /seed
-[22:20:25] [Server thread/INFO]: JammmieW issued server command: /seed
-[22:20:32] [Async Chat Thread - #0/INFO]: [Not Secure] <daanmal> ./seed
-[22:20:38] [Server thread/INFO]: daanmal issued server command: /op JammmieW
-[22:20:38] [Server thread/INFO]: [daanmal: Made JammmieW a server operator]
-[22:20:40] [Server thread/INFO]: JammmieW issued server command: /seed
-[22:20:44] [Server thread/INFO]: daanmal issued server command: /deop JammmieW
-[22:20:44] [Server thread/INFO]: [daanmal: Made JammmieW no longer a server operator]
-[22:21:49] [Server thread/INFO]: daanmal lost connection: Disconnected
-[22:21:49] [Server thread/INFO]: daanmal left the game
-[22:22:58] [Server thread/INFO]: JammmieW issued server command: /list
-[22:26:35] [Server thread/INFO]: [Not Secure] [Server] server gaat uit
-[22:26:47] [Async Chat Thread - #2/INFO]: [Not Secure] <JammmieW> oke
-[22:27:06] [Server thread/INFO]: JammmieW lost connection: Disconnected
-[22:27:06] [Server thread/INFO]: JammmieW left the game
-[22:27:38] [Server thread/INFO]: Stopping server
-[22:27:38] [Server thread/INFO]: [Chunky] Disabling Chunky v1.4.40
-[22:27:38] [Server thread/INFO]: [Geyser-Spigot] Disabling Geyser-Spigot v2.8.4-SNAPSHOT
-[22:27:38] [Server thread/INFO]: [Geyser-Spigot] Geyser wordt afgesloten.
-[22:27:39] [Server thread/INFO]: [Geyser-Spigot] Geyser is succesvol afgesloten.
-[22:27:39] [Server thread/INFO]: Saving players
-[22:27:39] [Server thread/INFO]: Saving worlds
-[22:27:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[22:27:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
-[22:27:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
-[22:27:39] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[22:27:39] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[22:27:39] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[22:27:39] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:38:52] [Server thread/INFO]: daanmal lost connection: Disconnected
+[16:38:52] [Server thread/INFO]: daanmal left the game
+[16:40:17] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[16:40:54] [Server thread/INFO]: Lucieduuk issued server command: /home nether
+[16:53:00] [Server thread/INFO]: Boas issued server command: /sethome bastion
+[16:53:08] [Server thread/INFO]: Lucieduuk issued server command: /sethome bastion
+[16:53:33] [Server thread/INFO]: Boas has made the advancement [Those Were the Days]
+[16:53:34] [Server thread/INFO]: Lucieduuk has made the advancement [Those Were the Days]
+[16:56:12] [Server thread/INFO]: Boas has made the advancement [War Pigs]
+[16:56:16] [Server thread/INFO]: Boas has made the advancement [Hidden in the Depths]
+[16:58:57] [Server thread/INFO]: Lucieduuk has made the advancement [War Pigs]
+[16:59:04] [Server thread/INFO]: Lucieduuk has made the advancement [Hidden in the Depths]
+[17:00:43] [Server thread/INFO]: Boas issued server command: /home base
+[17:00:46] [Server thread/INFO]: Lucieduuk was slain by Piglin Brute
+[17:01:10] [Server thread/INFO]: Lucieduuk issued server command: /home bastion
+[17:02:09] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[17:05:56] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:05:56] [Server thread/WARN]: Lucieduuk moved too quickly! -108.64104999999995,23.0,-60.19999000000007
+[17:10:52] [User Authenticator #5/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[17:10:52] [Server thread/INFO]: Disconnecting Boas (/62.45.221.73:56429): §4The same username is already playing on the server!
+[17:10:52] [Server thread/INFO]: Boas (/62.45.221.73:56429) lost connection: §4The same username is already playing on the server!
+[17:11:03] [Server thread/INFO]: Lucieduuk issued server command: /home huis
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:03] [Server thread/WARN]: Lucieduuk moved too quickly! -258.84247,8.0,-127.30150000000003
+[17:11:04] [User Authenticator #6/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[17:11:04] [Server thread/INFO]: Disconnecting Boas (/62.45.221.73:56707): §4The same username is already playing on the server!
+[17:11:04] [Server thread/INFO]: Boas (/62.45.221.73:56707) lost connection: §4The same username is already playing on the server!
+[17:11:05] [Server thread/INFO]: Boas lost connection: Timed out
+[17:11:05] [Server thread/INFO]: Boas left the game.
+[17:11:05] [Server thread/WARN]: handleDisconnection() called twice
+[17:11:48] [User Authenticator #7/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[17:11:53] [Server thread/INFO]: Boas joined the game
+[17:11:53] [Server thread/INFO]: Boas[/62.45.221.73:56794] logged in with entity id 26124 at ([world]-507.29816715567586, 78.875, 1421.1686833532674)
+[17:12:04] [ForkJoinPool.commonPool-worker-37/WARN]: [Geyser-Spigot] Unable to resolve Geyser api! Cannot check for Geyser updates.
+[17:12:20] [Craft Scheduler Thread - 45/INFO]: [AuthMe] Boas logged in 62.45.221.73
+[17:12:43] [Server thread/INFO]: Boas lost connection: Timed out
+[17:12:43] [Server thread/INFO]: Boas left the game.
+[17:12:43] [Server thread/WARN]: handleDisconnection() called twice
+[17:12:52] [User Authenticator #8/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[17:13:04] [Server thread/INFO]: Boas joined the game
+[17:13:04] [Server thread/INFO]: Boas[/62.45.221.73:56721] logged in with entity id 26381 at ([world]-507.29816715567586, 78.875, 1421.1686833532674)
+[17:13:34] [Server thread/INFO]: Boas lost connection: Login timeout exceeded, you have been kicked from the server, please try again!
+[17:13:34] [Server thread/INFO]: Boas left the game.
+[17:17:01] [Server thread/WARN]: Lucieduuk moved too quickly! 10.401659999999993,-1.6709200000000024,3.5454999999999472
+[17:17:01] [Server thread/WARN]: Lucieduuk moved too quickly! 10.094259999999963,-1.3693900000000028,3.481499999999869
+[17:17:01] [Server thread/WARN]: Lucieduuk moved too quickly! 10.094259999999963,-1.3693900000000028,3.481499999999869
+[17:17:06] [Server thread/WARN]: Lucieduuk moved too quickly! 9.015499999999975,-1.50047,4.102100000000064
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.585199999999986,-0.506140000000002,7.143900000000031
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:19] [Server thread/WARN]: Lucieduuk moved too quickly! 12.308899999999994,-0.2046100000000024,6.99109999999996
+[17:17:27] [Server thread/WARN]: Lucieduuk moved too quickly! 10.90160000000003,1.1212799999999987,7.011500000000069
+[17:17:31] [Server thread/WARN]: Lucieduuk moved too quickly! 8.719749999999976,2.5764500000000083,4.6983000000000175
+[17:20:36] [Server thread/WARN]: Lucieduuk was kicked for floating too long!
+[17:20:36] [Server thread/INFO]: Lucieduuk lost connection: Flying is not enabled on this server
+[17:20:36] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[17:20:36] [localSession-7-1/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens Flying is not enabled on this server
+[17:20:36] [Server thread/INFO]: Lucieduuk left the game.
+[17:20:37] [Server thread/WARN]: handleDisconnection() called twice
+[17:20:40] [User Authenticator #9/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[17:20:52] [Server thread/INFO]: Boas joined the game
+[17:20:52] [Server thread/INFO]: Boas[/62.45.221.73:56472] logged in with entity id 27683 at ([world]-507.29816715567586, 78.875, 1421.1686833532674)
+[17:21:02] [ForkJoinPool.commonPool-worker-38/WARN]: [Geyser-Spigot] Error whilst checking for Geyser update!
+java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:546) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1253) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1139) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1691) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1615) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:223) ~[?:?]
+	at org.geysermc.geyser.util.WebUtils.getJson(WebUtils.java:97) ~[?:?]
+	at org.geysermc.geyser.util.VersionCheckUtils.lambda$checkForGeyserUpdate$0(VersionCheckUtils.java:96) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) [?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) [?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) [?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) [?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) [?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) [?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) [?:?]
+[17:21:05] [Craft Scheduler Thread - 50/INFO]: [AuthMe] Boas logged in 62.45.221.73
+[17:21:22] [Server thread/INFO]: Boas issued server command: /home bed
+[17:21:30] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[17:21:30] [localSession-7-2/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[17:21:30] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[17:21:30] [Server thread/INFO]: Lucieduuk joined the game
+[17:21:30] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 27918 at ([world]-484.49808, 64.05411028861623, 1438.5912)
+[17:21:33] [WebSocketConnectReadThread-577/INFO]: [floodgate] Got disconnected from the skin uploader: failed to find the given code in combination with the verify code
+[17:22:00] [Server thread/INFO]: Lucieduuk lost connection: Login timeout exceeded, you have been kicked from the server, please try again!
+[17:22:00] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[17:22:00] [localSession-7-2/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens §r§4Login timeout exceeded, you have been kicked from the server, please try again!
+[17:22:00] [Server thread/INFO]: Lucieduuk left the game.
+[17:22:07] [Server thread/INFO]: Boas lost connection: Timed out
+[17:22:07] [Server thread/INFO]: Boas left the game.
+[17:22:07] [Server thread/WARN]: handleDisconnection() called twice
+[17:22:13] [User Authenticator #10/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[17:22:16] [Server thread/INFO]: Boas joined the game
+[17:22:16] [Server thread/INFO]: Boas[/62.45.221.73:56660] logged in with entity id 27978 at ([world]-473.6400582383984, 65.0, 1432.1335792618593)
+[17:22:31] [Craft Scheduler Thread - 50/INFO]: [AuthMe] Boas logged in 62.45.221.73
+[17:22:54] [Server thread/WARN]: Boas moved too quickly! -3.087224636863425,-0.380023674395531,12.83488441285499
+[17:22:54] [GeyserServerChild-4-2/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[17:22:54] [localSession-7-3/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[17:22:54] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[17:22:54] [Server thread/INFO]: Lucieduuk joined the game
+[17:22:54] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 28188 at ([world]-484.04803, 64.0, 1438.3114)
+[17:22:59] [Server thread/WARN]: Boas was kicked for floating too long!
+[17:22:59] [Server thread/INFO]: Boas lost connection: Flying is not enabled on this server
+[17:22:59] [Server thread/INFO]: Boas left the game.
+[17:22:59] [Server thread/WARN]: handleDisconnection() called twice
+[17:23:22] [User Authenticator #11/INFO]: UUID of player Boas is 90c550bc-e4c1-370b-b27b-610aff270b64
+[17:23:25] [Server thread/INFO]: Lucieduuk lost connection: Login timeout exceeded, you have been kicked from the server, please try again!
+[17:23:25] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[17:23:25] [localSession-7-3/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens §r§4Login timeout exceeded, you have been kicked from the server, please try again!
+[17:23:25] [Server thread/INFO]: Lucieduuk left the game.
+[17:23:25] [Server thread/INFO]: Boas joined the game
+[17:23:25] [Server thread/INFO]: Boas[/62.45.221.73:56508] logged in with entity id 28231 at ([world]-466.93453764180646, 74.0, 1432.5932457637011)
+[17:23:35] [ForkJoinPool.commonPool-worker-39/WARN]: [Geyser-Spigot] Error whilst checking for Geyser update!
+java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:546) ~[?:?]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[?:?]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[?:?]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531) ~[?:?]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:377) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1253) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1139) ~[?:?]
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1691) ~[?:?]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1615) ~[?:?]
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:223) ~[?:?]
+	at org.geysermc.geyser.util.WebUtils.getJson(WebUtils.java:97) ~[?:?]
+	at org.geysermc.geyser.util.VersionCheckUtils.lambda$checkForGeyserUpdate$0(VersionCheckUtils.java:96) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) [?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) [?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) [?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) [?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) [?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) [?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) [?:?]
+[17:23:36] [Craft Scheduler Thread - 51/INFO]: [AuthMe] Boas logged in 62.45.221.73
+[17:24:18] [GeyserServerChild-4-3/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[17:24:18] [localSession-7-4/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[17:24:18] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[17:24:18] [Server thread/INFO]: Lucieduuk joined the game
+[17:24:18] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 28470 at ([world]-484.01468, 64.0, 1438.1199)
+[17:24:48] [Server thread/INFO]: Lucieduuk lost connection: Login timeout exceeded, you have been kicked from the server, please try again!
+[17:24:48] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[17:24:48] [localSession-7-4/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens §r§4Login timeout exceeded, you have been kicked from the server, please try again!
+[17:24:49] [Server thread/INFO]: Lucieduuk left the game.
+[17:25:11] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] Speler is verbonden met de gebruikersnaam Lucieduuk
+[17:25:11] [localSession-7-1/INFO]: [Geyser-Spigot] Lucieduuk (ingelogd as: Lucieduuk) heeft verbinding gemaakt met de Java server
+[17:25:11] [Server thread/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is verbonden (UUID: 00000000-0000-0000-0009-01f30d600e95)
+[17:25:11] [Server thread/INFO]: Lucieduuk joined the game
+[17:25:11] [Server thread/INFO]: Lucieduuk[/62.238.143.84:0] logged in with entity id 28589 at ([world]-484.06342, 64.0, 1438.024)
+[17:25:33] [Craft Scheduler Thread - 52/INFO]: [AuthMe] Lucieduuk logged in 62.238.143.84
+[17:26:10] [Server thread/WARN]: Lucieduuk moved wrongly!
+[17:31:40] [Server thread/INFO]: Boas issued server command: /home bastion
+[17:31:42] [Server thread/INFO]: Lucieduuk issued server command: /home bastion
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:31:42] [Server thread/WARN]: Lucieduuk moved too quickly! -362.826563,30.0,24.42882
+[17:39:26] [Server thread/INFO]: Lucieduuk issued server command: /home netheritw
+[17:39:35] [Server thread/INFO]: Lucieduuk issued server command: /sethome netherite
+[17:39:41] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgate speler ingelogd als Lucieduuk is losgekoppeld
+[17:39:41] [GeyserServerChild-4-4/INFO]: [Geyser-Spigot] Lucieduuk is weggegaan van de Java server wegens Bedrock client verbroken
+[17:39:41] [Server thread/INFO]: Lucieduuk lost connection: Disconnected
+[17:39:41] [Server thread/INFO]: Lucieduuk left the game
+[17:41:38] [Server thread/INFO]: [Not Secure] [Server] server gaat uit
+[17:41:47] [Server thread/INFO]: [Not Secure] [Server] ik ga kijken of ik hem kan overzetten
+[17:41:55] [Async Chat Thread - #4/INFO]: <[0;31;22mBoas[m> isg[m
+[17:42:03] [Async Chat Thread - #3/INFO]: <[0;31;22mBoas[m> daarna wel weer aan?[m
+[17:42:30] [Server thread/INFO]: Boas tried to swim in lava
+[17:42:44] [Server thread/INFO]: Boas issued server command: /home bastion
+[17:42:47] [Async Chat Thread - #4/INFO]: <[0;31;22mBoas[m> wacht[m
+[17:43:11] [Server thread/INFO]: [Not Secure] [Server] ga ik proberen
+[17:43:51] [Server thread/INFO]: [Not Secure] [Server] wanneer
+[17:43:53] [Server thread/INFO]: [Not Secure] [Server] uit
+[17:43:56] [Server thread/INFO]: Boas issued server command: /home base
+[17:43:59] [Server thread/INFO]: Boas burned to death
+[17:44:11] [Async Chat Thread - #6/INFO]: <[0;31;22mBoas[m> kutzooi[m
+[17:44:24] [Async Chat Thread - #5/INFO]: <[0;31;22mBoas[m> k ga dood in de lava al mn goeie gear weg[m
+[17:44:34] [Server thread/INFO]: [Not Secure] [Server] oei
+[17:45:03] [Server thread/INFO]: Boas issued server command: /home bastion
+[17:45:57] [Async Chat Thread - #8/INFO]: <[0;31;22mBoas[m> zet maar uit[m
+[17:46:00] [Server thread/INFO]: Boas issued server command: /home base
+[17:46:30] [Server thread/INFO]: Boas lost connection: Disconnected
+[17:46:30] [Server thread/INFO]: Boas left the game
+[17:47:37] [Server thread/INFO]: Stopping the server
+[17:47:37] [Server thread/INFO]: Stopping server
+[17:47:37] [Server thread/INFO]: [Geyser-Spigot] Disabling Geyser-Spigot v2.8.4-SNAPSHOT
+[17:47:37] [Server thread/INFO]: [Geyser-Spigot] Geyser wordt afgesloten.
+[17:47:37] [Server thread/INFO]: [Geyser-Spigot] Geyser is succesvol afgesloten.
+[17:47:37] [Server thread/INFO]: [AuthMe] Disabling AuthMe v5.6.0-bCUSTOM
+[17:47:37] [Server thread/INFO]: [AuthMe] Waiting for 0 tasks to finish
+[17:47:37] [Server thread/INFO]: [AuthMe] AuthMe 5.6.0-bCUSTOM disabled!
+[17:47:37] [Server thread/INFO]: [WorldGuard] Disabling WorldGuard v7.0.14+2339-43997ec
+[17:47:37] [Server thread/INFO]: [WorldGuard] Shutting down executor and cancelling any pending tasks...
+[17:47:37] [Server thread/INFO]: [floodgate] Disabling floodgate v2.2.5-SNAPSHOT (b120-0a8cba0)
+[17:47:37] [Server thread/INFO]: Disabling Essentials v2.21.2
+[17:47:37] [Server thread/INFO]: [Chunky] Disabling Chunky v1.4.40
+[17:47:37] [Server thread/INFO]: [WorldEdit] Disabling WorldEdit v7.3.16+cbf4bd5
+[17:47:37] [Server thread/INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
+[17:47:37] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.0
+[17:47:37] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[17:47:37] [Server thread/INFO]: [LuckPerms] Closing storage...
+[17:47:37] [Server thread/INFO]: [LuckPerms] Goodbye!
+[17:47:37] [Server thread/INFO]: Saving players
+[17:47:37] [Server thread/INFO]: Saving worlds
+[17:47:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:47:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[17:47:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[17:47:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[17:47:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[17:47:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[17:47:37] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
